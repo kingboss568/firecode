@@ -1,27 +1,19 @@
-# Fastlane Deliver 永久樹（跨專案）
+# 消防法規全圖解 iOS
 
-先讀：`永久列管/05_iOS上架Fastlane技能/SKILL.md`
+- Bundle ID: `com.taiwanarch.firecode`
+- App Store Connect ID: `6776620148`
+- Update target: `1.3 (6)`
+- Apple team/account: Yu Shiung Jiang / `jushiung@gmail.com`
 
-## 套用到新專案
+## Commercial update
 
-```bash
-cd "/Volumes/Crucial X6/@CodexAPP 13套戰略"
-./apply_fastlane_deliver_template.sh "/你的專案路徑/"
-```
+- Six functional tabs, including `圖卡快覽`.
+- Pinterest-style two-column gallery backed by all 250 local illustrations.
+- 100 unique interactive professional tools with checklist, progress, risk score, persistent notes, and sharing.
+- UI tests live in `UITests/CommercialUpdateUITests.swift`.
 
-## 每個專案第一次設定
+## Release contract
 
-1. 複製 `.env.fastlane.example` 為 `.env.fastlane`
-2. 確認 `ASC_ISSUER_ID` / `ASC_KEY_ID` / `ASC_KEY_FILE`
-3. 填入 `APP_IDENTIFIER`（可寫在 `.env.fastlane`）
-4. 如要上傳 IPA，填入 `IPA_PATH`
-5. 更新 `fastlane/metadata/zh-Hant/*.txt`
-6. 確認 Privacy Policy / Support 兩頁已在 repo 且已 push
+The App Store binary must be produced only by an Xcode Cloud `Archive - iOS` workflow and synchronized to App Store Connect as `VALID`. Fastlane may update metadata/screenshots, select that Cloud build, and submit review. Local IPA/archive upload is disabled in `fastlane/Fastfile`.
 
-## 執行
-
-```bash
-./scripts/deliver_upload_all.sh
-```
-
-此腳本會上傳 metadata、screenshots；若 `.env.fastlane` 有 `IPA_PATH`，也會執行 IPA 上傳。
+Use the Jiang account and Xcode 27 beta through a per-command `DEVELOPER_DIR`; never switch global `xcode-select`.

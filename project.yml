@@ -64,6 +64,19 @@ targets:
         ENABLE_PREVIEWS: "YES"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+  CommercialUpdateUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: UITests
+    dependencies:
+      - target: TaiwanBuildingCode
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taiwanarch.firecode.uitests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TEST_TARGET_NAME: TaiwanBuildingCode
 
 schemes:
   TaiwanBuildingCode:
@@ -75,3 +88,7 @@ schemes:
       storeKitConfiguration: TaiwanBuildingCode/Resources/Configuration.storekit
     archive:
       config: Release
+    test:
+      config: Debug
+      targets:
+        - CommercialUpdateUITests

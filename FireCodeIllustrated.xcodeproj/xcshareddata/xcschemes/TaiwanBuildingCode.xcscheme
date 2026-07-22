@@ -39,7 +39,20 @@
          </BuildableReference>
       </MacroExpansion>
       <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "180D4CE27DDAEDFCB77338B2"
+               BuildableName = "CommercialUpdateUITests.xctest"
+               BlueprintName = "CommercialUpdateUITests"
+               ReferencedContainer = "container:FireCodeIllustrated.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
    </TestAction>
    <LaunchAction
       buildConfiguration = "Debug"

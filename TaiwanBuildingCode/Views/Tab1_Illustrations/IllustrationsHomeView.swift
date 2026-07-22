@@ -129,7 +129,7 @@ struct IllustrationsHomeView: View {
             Divider().frame(height: 32).overlay(AppTheme.line)
             StatColumn(value: "20", label: "免費預覽")
             Divider().frame(height: 32).overlay(AppTheme.line)
-            StatColumn(value: "60", label: "工具測驗")
+            StatColumn(value: "100", label: "專業工具")
             Divider().frame(height: 32).overlay(AppTheme.line)
             StatColumn(value: "5", label: "大分類")
         }
@@ -165,8 +165,8 @@ struct IllustrationsHomeView: View {
             .buttonStyle(.plain)
 
             HStack(spacing: 10) {
-                NavigationLink { CalculatorsHomeView() } label: {
-                    FocusCard(title: "消防工具庫", subtitle: "60 個檢核工具", icon: "rectangle.grid.2x2", color: AppTheme.blueprint, compact: true)
+                NavigationLink { ProfessionalToolsHomeView() } label: {
+                    FocusCard(title: "消防工具庫", subtitle: "100 個互動工具", icon: "wrench.and.screwdriver.fill", color: AppTheme.blueprint, compact: true)
                 }
                 NavigationLink { RegulatoryResourcesView() } label: {
                     FocusCard(title: "官方資源", subtitle: "法規與網站入口", icon: "link", color: AppTheme.resourceBlue, compact: true)

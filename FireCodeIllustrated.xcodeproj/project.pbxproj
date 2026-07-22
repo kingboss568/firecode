@@ -49,6 +49,7 @@
 		2063C3DDF73EF93477F4C009 /* 08-20-滅火器過期檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3A45BB9FA674DD864CA1CDE6 /* 08-20-滅火器過期檢修申報流程檢核.heic */; };
 		20AD506C61995F8AFAA47A9A /* 05-24-百貨商場緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E5CDB592540A499E5202B283 /* 05-24-百貨商場緊急廣播設備檢核.heic */; };
 		20F97EEEEF5117423214714E /* 05-30-停車空間緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9CCA5369C5E0C75BB72EC759 /* 05-30-停車空間緊急廣播設備檢核.heic */; };
+		2138E6A22C12A173E91B356A /* CommercialUpdateUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBFA29D38C1D4D74FF4994CE /* CommercialUpdateUITests.swift */; };
 		24063BB4D1F0077A90C9FC31 /* 03-14-辦公室天花撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 969CFE23A6CEE8BCCFFD61A3 /* 03-14-辦公室天花撒水設備送水口檢核.heic */; };
 		25B9F5294210E7B574651957 /* 04-13-鍋爐房水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F27CDBAE171ED2EDF5B1E636 /* 04-13-鍋爐房水霧滅火設備檢核.heic */; };
 		262904272FE5994E3703A57F /* 02-12-廚房火源室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9F97E1EF74D1D3A6D6493384 /* 02-12-廚房火源室外消防栓設備檢核.heic */; };
@@ -300,6 +301,16 @@
 		FEE378ECCA5A9AA6297724E4 /* 07-07-地下層連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 382D16953C578A3E43610E66 /* 07-07-地下層連結送水管檢核.heic */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		71F5F6A8F105BE1EC1E007D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC612B27BCF0332C03020E89 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2D18A6C4BF709B152A42B235;
+			remoteInfo = TaiwanBuildingCode;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		01F56478B1FB9C83E1071A93 /* 04-23-倉儲空間泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-23-倉儲空間泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
 		022DFC94192FAF34D609A127 /* 07-22-機械排煙區連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-22-機械排煙區連結送水管檢核.heic"; sourceTree = "<group>"; };
@@ -387,6 +398,7 @@
 		49A1AF2CFE71995964F5E37B /* FloorAreaCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloorAreaCalculatorView.swift; sourceTree = "<group>"; };
 		49D64A804E613A8C2D8CEA6F /* BCRCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCRCalculatorView.swift; sourceTree = "<group>"; };
 		4A42FF8FE42A337FD2C140FE /* 07-13-緊急昇降機間連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-13-緊急昇降機間連結送水管檢核.heic"; sourceTree = "<group>"; };
+		4ACCC043A533A389D42E4311 /* CommercialUpdateUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CommercialUpdateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4B0E402014EB5AECF8EBA2CA /* 08-03-常見遮蔽缺失.heic */ = {isa = PBXFileReference; path = "08-03-常見遮蔽缺失.heic"; sourceTree = "<group>"; };
 		4B432BF759B0A75C529DD303 /* 06-14-無開口樓層避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-14-無開口樓層避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
 		4B91C272EC487B2CC49B6F07 /* 01-08-無開口樓層自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-08-無開口樓層自動撒水設備檢核.heic"; sourceTree = "<group>"; };
@@ -558,6 +570,7 @@
 		D817C67C93F8E26214FF8311 /* 03-40-餐飲區撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-40-餐飲區撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
 		D84B29D26B6787EB89AD2C67 /* 05-23-百貨商場手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-23-百貨商場手動報警設備檢核.heic"; sourceTree = "<group>"; };
 		D8860499A5EAFC3625DDDEC0 /* 06-17-觀眾席避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-17-觀眾席避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		DBFA29D38C1D4D74FF4994CE /* CommercialUpdateUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommercialUpdateUITests.swift; sourceTree = "<group>"; };
 		DBFC26E8018E0513E37FDB9A /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calculator.swift; sourceTree = "<group>"; };
 		DE768AF1A196267F667841B7 /* 02-18-商場賣場室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-18-商場賣場室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
 		DF41F51F7593C7B210DC6620 /* 01-29-室內停車場自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-29-室內停車場自動撒水設備檢核.heic"; sourceTree = "<group>"; };
@@ -616,6 +629,7 @@
 			isa = PBXGroup;
 			children = (
 				9A932EA2016C9CD2929F547C /* TaiwanBuildingCode */,
+				E461BF1E3262669BA4E02C68 /* UITests */,
 				F63F58D9D53E062E7DB0159C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -720,6 +734,14 @@
 				8F1C85C251B96AE2B9DE93BA /* articles.json */,
 			);
 			path = data;
+			sourceTree = "<group>";
+		};
+		E461BF1E3262669BA4E02C68 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				DBFA29D38C1D4D74FF4994CE /* CommercialUpdateUITests.swift */,
+			);
+			path = UITests;
 			sourceTree = "<group>";
 		};
 		EB771794FD12702CC502BDBE /* images */ = {
@@ -1008,6 +1030,7 @@
 		F63F58D9D53E062E7DB0159C /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				4ACCC043A533A389D42E4311 /* CommercialUpdateUITests.xctest */,
 				7C778C83E3A68029759707D1 /* TaiwanBuildingCode.app */,
 			);
 			name = Products;
@@ -1047,6 +1070,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		180D4CE27DDAEDFCB77338B2 /* CommercialUpdateUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8687A956E5BA29A10CE0982C /* Build configuration list for PBXNativeTarget "CommercialUpdateUITests" */;
+			buildPhases = (
+				1DBA5F600D8E8D07F32A5DBF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A45CB6FB968B060A1CA2EEF3 /* PBXTargetDependency */,
+			);
+			name = CommercialUpdateUITests;
+			packageProductDependencies = (
+			);
+			productName = CommercialUpdateUITests;
+			productReference = 4ACCC043A533A389D42E4311 /* CommercialUpdateUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		2D18A6C4BF709B152A42B235 /* TaiwanBuildingCode */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3F4AF2CBAC60F779F464BABA /* Build configuration list for PBXNativeTarget "TaiwanBuildingCode" */;
@@ -1074,6 +1115,11 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					180D4CE27DDAEDFCB77338B2 = {
+						DevelopmentTeam = 7H7ZUG2WX8;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 2D18A6C4BF709B152A42B235;
+					};
 					2D18A6C4BF709B152A42B235 = {
 						DevelopmentTeam = 7H7ZUG2WX8;
 						ProvisioningStyle = Automatic;
@@ -1094,6 +1140,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				180D4CE27DDAEDFCB77338B2 /* CommercialUpdateUITests */,
 				2D18A6C4BF709B152A42B235 /* TaiwanBuildingCode */,
 			);
 		};
@@ -1364,6 +1411,14 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1DBA5F600D8E8D07F32A5DBF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2138E6A22C12A173E91B356A /* CommercialUpdateUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		68C2DB2DB91D4352E8E49650 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1410,6 +1465,14 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		A45CB6FB968B060A1CA2EEF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2D18A6C4BF709B152A42B235 /* TaiwanBuildingCode */;
+			targetProxy = 71F5F6A8F105BE1EC1E007D1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
 		1217036E9BCDD4B3056E20A4 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1429,6 +1492,24 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		32853BE42E7B880224E1DAEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taiwanarch.firecode.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaiwanBuildingCode;
+			};
+			name = Debug;
 		};
 		3297D2F8C1F8331A34DFDF98 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -1576,6 +1657,24 @@
 			};
 			name = Debug;
 		};
+		D418B921185D5A333F18C7F5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taiwanarch.firecode.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TaiwanBuildingCode;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -1584,6 +1683,15 @@
 			buildConfigurations = (
 				B7E87CCEC1271A921612D6B9 /* Debug */,
 				1217036E9BCDD4B3056E20A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8687A956E5BA29A10CE0982C /* Build configuration list for PBXNativeTarget "CommercialUpdateUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				32853BE42E7B880224E1DAEC /* Debug */,
+				D418B921185D5A333F18C7F5 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
