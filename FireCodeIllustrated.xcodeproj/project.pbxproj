@@ -1,0 +1,1603 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00A1A4B1C2C3FB716F61D6D7 /* 02-09-電氣機房室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5150E8CB4BB058944F4A6942 /* 02-09-電氣機房室外消防栓設備檢核.heic */; };
+		02006957D4B5A1B4550FDF26 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68CE0E65FFC27C80DBEA7841 /* OnboardingView.swift */; };
+		03267B6DE414309859B53FF7 /* 03-01-撒水頭淨空與障礙物.heic in Resources */ = {isa = PBXBuildFile; fileRef = EFAB252F057A80EA4BE4B2F3 /* 03-01-撒水頭淨空與障礙物.heic */; };
+		046DAEA144FE367DA3E25130 /* 06-29-百貨商場避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 88D8AA7EE0DD0535E58847BF /* 06-29-百貨商場避難方向指示燈檢核.heic */; };
+		08E9FA7AA07F728AD980B9DA /* RegulatoryResourcesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EB53D2389A432E397B4BF82 /* RegulatoryResourcesView.swift */; };
+		0925B191108BD470739EA6AB /* 01-11-高層建築自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 134207F158C569F51071B2EE /* 01-11-高層建築自動撒水設備檢核.heic */; };
+		09284DAB2A23564BF9721A5B /* IAPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D6917A22EAE608E70DF15D3 /* IAPManager.swift */; };
+		09E0497FCF06C0F82D6E0609 /* 07-10-特別安全梯連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = EEADCE0ECE6675F63A284A83 /* 07-10-特別安全梯連結送水管檢核.heic */; };
+		09F594D6A97E915CAF022DD0 /* 07-03-緊急電源插座.heic in Resources */ = {isa = PBXBuildFile; fileRef = EEA7E99CA066BB25F79ECBDF /* 07-03-緊急電源插座.heic */; };
+		0B3037FFCDC83D94F12F41D8 /* 04-20-機械停車泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5D90C7BDA8740059283138DD /* 04-20-機械停車泡沫滅火設備檢核.heic */; };
+		0CCD473CC51252E5E4C29F26 /* 02-18-商場賣場室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = DE768AF1A196267F667841B7 /* 02-18-商場賣場室外消防栓設備檢核.heic */; };
+		0D8A1485B0A3C2145700CA0D /* 02-27-停車空間室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9070CFBB0D98B20965B8A798 /* 02-27-停車空間室外消防栓設備檢核.heic */; };
+		0DA2CD0C875F7FAE2FBEBC97 /* 08-02-檢修申報流程.heic in Resources */ = {isa = PBXBuildFile; fileRef = C45AEE7B470976BED0BC7544 /* 08-02-檢修申報流程.heic */; };
+		0EF498F0B718D51D6E20389C /* 02-33-辦公室室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3D8F7BF0F7B9BB5792675065 /* 02-33-辦公室室外消防栓設備檢核.heic */; };
+		0F5E13E8D8740834B61BA32F /* 07-16-消防車動線連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 89F022ACF4A605C68B8559A3 /* 07-16-消防車動線連結送水管檢核.heic */; };
+		0FD57490D87291CDEF52EE7C /* 02-02-第一種消防栓箱.heic in Resources */ = {isa = PBXBuildFile; fileRef = 703E5A5106D981A4DC30E5A9 /* 02-02-第一種消防栓箱.heic */; };
+		1068D0E4AEAC87F98022BB27 /* 04-23-倉儲空間泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 01F56478B1FB9C83E1071A93 /* 04-23-倉儲空間泡沫滅火設備檢核.heic */; };
+		106D6E674953A437B1D38EF8 /* 05-28-停車空間火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 87E256DCE14720CDC81C5082 /* 05-28-停車空間火警自動警報設備檢核.heic */; };
+		10D83D8C2CA5063884A0C972 /* 01-21-旅館客房樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6A2FFDCDC108A19080F52A55 /* 01-21-旅館客房樓層與面積設置判定檢核.heic */; };
+		11DB5BA8F8ACF7042180160F /* 06-24-醫療機構緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8E5E0979489A1139F766934D /* 06-24-醫療機構緊急照明設備檢核.heic */; };
+		12057023628D1D491F6B96E7 /* 04-27-化學品儲放二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 43EC91CF906DDBF14FAB11E8 /* 04-27-化學品儲放二氧化碳滅火設備檢核.heic */; };
+		150FC24CF67D0B0130FDCE88 /* 08-10-撒水頭遮蔽設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 59DCAB4540248C221CDDDE3E /* 08-10-撒水頭遮蔽設備標示錯誤檢核.heic */; };
+		15443B16854099FDF9B5CD23 /* 08-14-消防栓箱遮蔽檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B125AC6E72B1009B519BCF4B /* 08-14-消防栓箱遮蔽檢修申報流程檢核.heic */; };
+		156EE0440BC15DDEE72126EA /* 03-36-機房空間撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6AE3B69F414F22B8A81DEB4B /* 03-36-機房空間撒水設備水源檢核.heic */; };
+		16AED8F371594C39DC7D2A53 /* 03-19-地下層撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F53435E790F4FCBAA4E8532D /* 03-19-地下層撒水頭淨空檢核.heic */; };
+		16FC47893EF6C07AA374CA84 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 60A44A994482D33719120026 /* PrivacyInfo.xcprivacy */; };
+		1765C4650C9FAD5E47EB1E8F /* ArticleStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C724910879E1E63B41814BB2 /* ArticleStore.swift */; };
+		17F277352DFDFBD764642D9F /* 03-27-高架儲存撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9453752E0B59D90A6CE74E19 /* 03-27-高架儲存撒水設備水源檢核.heic */; };
+		180474A4006C69EE3738870D /* 04-03-二氧化碳滅火設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5F080BEDB049B114AC5C52FC /* 04-03-二氧化碳滅火設備.heic */; };
+		18365B1FFD34F9172D525ACD /* 01-09-無開口樓層樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FBDE5BC29778F086DA685BB9 /* 01-09-無開口樓層樓層與面積設置判定檢核.heic */; };
+		1840B81BA4DE16BBE81E9410 /* 07-14-緊急昇降機間排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B9C0353BB4C6A3B9EF8D457F /* 07-14-緊急昇降機間排煙設備檢核.heic */; };
+		18B0464FF12AC65E1D627BA8 /* 07-01-排煙設備與防煙區劃.heic in Resources */ = {isa = PBXBuildFile; fileRef = 609CE40933D9BCBF70F2ADC3 /* 07-01-排煙設備與防煙區劃.heic */; };
+		198265531C52B847B4127B0D /* articles.json in Resources */ = {isa = PBXBuildFile; fileRef = 8F1C85C251B96AE2B9DE93BA /* articles.json */; };
+		1AA6F6B100A430E17360075D /* 05-23-百貨商場手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = D84B29D26B6787EB89AD2C67 /* 05-23-百貨商場手動報警設備檢核.heic */; };
+		1AFC8163E569899D7883DB8F /* 03-33-裝修天花撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 63C22C1E1F75B07D1D9EBD82 /* 03-33-裝修天花撒水設備水源檢核.heic */; };
+		1B1B60D7BC41BA61F3D13F30 /* 04-33-通信機房二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 460D8F001AD2952EF1E6188C /* 04-33-通信機房二氧化碳滅火設備檢核.heic */; };
+		1B90E5BFE4F8A42D9A370E0D /* 05-18-旅館客房緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3A46D2F8BCF3BA1D9697540A /* 05-18-旅館客房緊急廣播設備檢核.heic */; };
+		1D6F7F2040813B19949B2012 /* 06-07-樓梯坡道出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = CA22FB2461D27D7AA3EFAAA7 /* 06-07-樓梯坡道出口標示燈檢核.heic */; };
+		1ECF4D96DAEBB3B63885D543 /* 01-17-百貨商場自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8C26FBE635B739E97A256524 /* 01-17-百貨商場自動撒水設備檢核.heic */; };
+		2063C3DDF73EF93477F4C009 /* 08-20-滅火器過期檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3A45BB9FA674DD864CA1CDE6 /* 08-20-滅火器過期檢修申報流程檢核.heic */; };
+		20AD506C61995F8AFAA47A9A /* 05-24-百貨商場緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E5CDB592540A499E5202B283 /* 05-24-百貨商場緊急廣播設備檢核.heic */; };
+		20F97EEEEF5117423214714E /* 05-30-停車空間緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9CCA5369C5E0C75BB72EC759 /* 05-30-停車空間緊急廣播設備檢核.heic */; };
+		24063BB4D1F0077A90C9FC31 /* 03-14-辦公室天花撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 969CFE23A6CEE8BCCFFD61A3 /* 03-14-辦公室天花撒水設備送水口檢核.heic */; };
+		25B9F5294210E7B574651957 /* 04-13-鍋爐房水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F27CDBAE171ED2EDF5B1E636 /* 04-13-鍋爐房水霧滅火設備檢核.heic */; };
+		262904272FE5994E3703A57F /* 02-12-廚房火源室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9F97E1EF74D1D3A6D6493384 /* 02-12-廚房火源室外消防栓設備檢核.heic */; };
+		2650EB18A5A5CB97DAB0D156 /* 02-13-放映室滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3ED635EEAA8D8D786CCBEE3A /* 02-13-放映室滅火器配置檢核.heic */; };
+		278FAA7B4827019748A163D3 /* 03-37-百貨商場撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = A1CFDCFCCD12B36DD362BCCA /* 03-37-百貨商場撒水頭淨空檢核.heic */; };
+		28E0E20288988AE1C5E112C2 /* 03-29-挑空空間撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 163189A0CF4E3F8A68D54535 /* 03-29-挑空空間撒水設備送水口檢核.heic */; };
+		2935642251E72F96DB214129 /* CalculatorComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AC57898D84BE20E063395B0 /* CalculatorComponents.swift */; };
+		293C57272A05B4B62B092B8F /* 07-11-特別安全梯排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = AFF5B56B89B77B56515736F9 /* 07-11-特別安全梯排煙設備檢核.heic */; };
+		29CD4EAE89C3D9C9FEF7F417 /* 02-07-電氣機房滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E194ECBA5C8584A86C111A2C /* 02-07-電氣機房滅火器配置檢核.heic */; };
+		2A5344F4E57847FC80E28F4C /* 07-20-屋頂平台排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 18C8D03CCE42E8CD3BC95D1D /* 07-20-屋頂平台排煙設備檢核.heic */; };
+		2B31C5326B99A5E1B96F6227 /* 01-10-高層建築室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FEA31D62615256FAF191B7C4 /* 01-10-高層建築室內消防栓設備檢核.heic */; };
+		2BDA8B358651FB21A47655E3 /* 04-32-通信機房泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = A8FE1C1D3BBCF8231655EB10 /* 04-32-通信機房泡沫滅火設備檢核.heic */; };
+		2BF9E8CEAE09E93FE10473EF /* 04-35-資料機房泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E43988582096B7064D869894 /* 04-35-資料機房泡沫滅火設備檢核.heic */; };
+		2C94C9FE98EF3405DCA9111E /* 02-24-倉庫空間室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3286C163860E0FEBD06D5E19 /* 02-24-倉庫空間室外消防栓設備檢核.heic */; };
+		2CE417A8D4879C5841E6093A /* 02-32-辦公室第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FCB8F03B40A1B6FAA6742E12 /* 02-32-辦公室第一種消防栓箱檢核.heic */; };
+		2DB2401CEE9E93D29210AB83 /* 06-06-走廊轉角緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E687E3AF7D05B8F6CD630B0F /* 06-06-走廊轉角緊急照明設備檢核.heic */; };
+		2E3558BD339EF1FE816ABDF2 /* 06-26-學校教室避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C51E3A5948508F71B93FB757 /* 06-26-學校教室避難方向指示燈檢核.heic */; };
+		2E38008EB996FB4574AA860F /* 03-26-高架儲存撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7AA911B789DACF568D987890 /* 03-26-高架儲存撒水設備送水口檢核.heic */; };
+		2E3DB3EECEAB2AA45094EEE9 /* 06-05-走廊轉角避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B81028485822061BCEA33A57 /* 06-05-走廊轉角避難方向指示燈檢核.heic */; };
+		2EA3D57F558CBFA5250AF5F8 /* FireCommonClausesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DE46ABFF3E1AAEAD0C195C9 /* FireCommonClausesView.swift */; };
+		30FCEB85418D4D6D6250F873 /* 05-27-學校教室緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = EE1B2479CD98A5D84BDC5651 /* 05-27-學校教室緊急廣播設備檢核.heic */; };
+		339C3D882D3DDC9C54F4801C /* 05-01-火警自動警報設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = A55DBE5B2E88511A82FBC64A /* 05-01-火警自動警報設備.heic */; };
+		33A5A3E9D31B938912053634 /* 02-17-商場賣場第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E80BCCDE83971E994C43260D /* 02-17-商場賣場第一種消防栓箱檢核.heic */; };
+		35A011310CCFB8A8C2DED72D /* 02-21-工廠作業室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4F9F1439970FFE384EE1F533 /* 02-21-工廠作業室外消防栓設備檢核.heic */; };
+		36183BB98866B802F414169D /* 06-27-學校教室緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = EB3A16992F9D20B0149F1C08 /* 06-27-學校教室緊急照明設備檢核.heic */; };
+		3639BBE6731A57AF488841BB /* 06-34-工廠空間出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7B9C4FE6E115BE209BAD16E8 /* 06-34-工廠空間出口標示燈檢核.heic */; };
+		363DADCA1FB9FEB8783C12F5 /* 05-20-醫療機構手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 029160B421335D2C2E6EC36C /* 05-20-醫療機構手動報警設備檢核.heic */; };
+		38739F209A3CF00ECB07DB3F /* 08-16-出口燈遮蔽設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 092A32AD74264417459EBABC /* 08-16-出口燈遮蔽設備標示錯誤檢核.heic */; };
+		38FD5D5147437C598B62BBAE /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = B06C41D2C41471C1361D2AA3 /* Constants.swift */; };
+		3A2E689BFE199808FE682928 /* 04-07-電氣機房水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C97C1CC492F576CEBE6B5F04 /* 04-07-電氣機房水霧滅火設備檢核.heic */; };
+		3A7D3FA279C5A6C428339967 /* 07-24-機械排煙區緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = CA0D597D8CC273DD6ABCDC54 /* 07-24-機械排煙區緊急電源插座檢核.heic */; };
+		3B79B336DDBC4E219ED71A93 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5813CF86276B44E1ABBB9766 /* AppTheme.swift */; };
+		3C3A0C30AA4568C579CB6EDD /* 01-16-百貨商場室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 25D34AE41162E7E74F5130B8 /* 01-16-百貨商場室內消防栓設備檢核.heic */; };
+		3CBA3472A0D72FD2E518CFC4 /* 03-05-倉庫貨架撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4CD8BE2BBF3858A931BDA78C /* 03-05-倉庫貨架撒水設備送水口檢核.heic */; };
+		3EBA37BB2830ECA092298805 /* 03-34-機房空間撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 32040B70C4768BECB8BFA245 /* 03-34-機房空間撒水頭淨空檢核.heic */; };
+		3F118A015CF6A01AE92387E4 /* IllustrationsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77F79994CD29D59D17D1C615 /* IllustrationsHomeView.swift */; };
+		3F8685CA09C25E40F33FDB87 /* 03-21-地下層撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 770B46A233111119ADFD0ADB /* 03-21-地下層撒水設備水源檢核.heic */; };
+		4278AF7909D327F35132F7A4 /* 01-13-複合用途室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E734122DB673C3089A63FFBD /* 01-13-複合用途室內消防栓設備檢核.heic */; };
+		4414FE2AD90BB0B2C8F8039E /* 02-35-旅館樓層第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9C99160B45D94670D56A9604 /* 02-35-旅館樓層第一種消防栓箱檢核.heic */; };
+		45E990524C3F5F2E2DCC5560 /* CommonClausesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72C9F9FB6431503C53721377 /* CommonClausesView.swift */; };
+		4782E4530F7F9753390132A3 /* 03-20-地下層撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4334E1960A7568690AFCD5C6 /* 03-20-地下層撒水設備送水口檢核.heic */; };
+		48F9D82F86CF8AA46BA321B6 /* 06-23-醫療機構避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 962F1483C7AB705E8C569AE0 /* 06-23-醫療機構避難方向指示燈檢核.heic */; };
+		4AA0A80346615AB49BE19F6D /* 05-25-學校教室火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C1F0E6F4688D7A1418E76DC5 /* 05-25-學校教室火警自動警報設備檢核.heic */; };
+		4B6878C1D34E10D7085B7353 /* 04-21-機械停車二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B525E67259841E61B371FA80 /* 04-21-機械停車二氧化碳滅火設備檢核.heic */; };
+		4B8D6227952C240D12545734 /* 04-01-水霧滅火設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = F707B88F18F4BADF7B173CEF /* 04-01-水霧滅火設備.heic */; };
+		4BE2BCBCA2A36C6B09831F60 /* 02-26-停車空間第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9AEC0D3FF093DF6AB789892B /* 02-26-停車空間第一種消防栓箱檢核.heic */; };
+		4D10F3D72D671DE99579D6FE /* 06-16-觀眾席出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4D2C8FC92E7BDAA7D32B38BA /* 06-16-觀眾席出口標示燈檢核.heic */; };
+		4F3DDFC207E45223442E7D9C /* 03-07-停車空間撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7BC52A9F88C81C10CAA4ED66 /* 03-07-停車空間撒水頭淨空檢核.heic */; };
+		4F7CD4D2012E15B7505B28DD /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1683DABD5ED5EFCA3D97A3 /* SearchView.swift */; };
+		4F8912A2ECA6422F4DEC84AA /* 02-23-倉庫空間第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 286A968BADB774381CAFC1F3 /* 02-23-倉庫空間第一種消防栓箱檢核.heic */; };
+		4FFE632836C0E4CC235D6128 /* 03-40-餐飲區撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = D817C67C93F8E26214FF8311 /* 03-40-餐飲區撒水頭淨空檢核.heic */; };
+		506627971BFAE462A47E222D /* 02-10-廚房火源滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B4E9DF4F97CBECB5C2A6B5DF /* 02-10-廚房火源滅火器配置檢核.heic */; };
+		5230F3AF3C020A4EF1D3B0EF /* 06-19-旅館客房出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F3536638B11B8F9F1A009CD4 /* 06-19-旅館客房出口標示燈檢核.heic */; };
+		52330B70405954AFF338AEE2 /* 02-25-停車空間滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = DFC258275923FF512659D1BC /* 02-25-停車空間滅火器配置檢核.heic */; };
+		593B3EB83FAABE2B3E048C2C /* 06-03-緊急照明設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = D7DFAE2AB5F43BBEBFC0FC66 /* 06-03-緊急照明設備.heic */; };
+		59932196AB9157C93BA1E9B6 /* 06-18-觀眾席緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1B524E3E56A687F18D23E11A /* 06-18-觀眾席緊急照明設備檢核.heic */; };
+		59ACAE0F66D28D253743463D /* CalculatorContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71B867202C2F48EC6D1B649 /* CalculatorContainer.swift */; };
+		59C33393D3D84E14248600DA /* 05-13-電梯昇降路火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C7FABA6C5488AF47AD2E426E /* 05-13-電梯昇降路火警自動警報設備檢核.heic */; };
+		5AD49CB2B903E2ADE5199FEC /* 03-24-無開口樓層撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 95209261F2E0AE788D4C50BA /* 03-24-無開口樓層撒水設備水源檢核.heic */; };
+		5AE14EDCB67C4F8FBAD3C439 /* PreviewLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B471848B03FF4263A264D96 /* PreviewLockView.swift */; };
+		5C87E12666C15FFFFF5AFEDF /* 08-07-設備標示設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 67F218F9759F0CB1091F426E /* 08-07-設備標示設備標示錯誤檢核.heic */; };
+		5DD7786F2C58D0C52D2EA0CF /* 01-01-室內消防栓設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = 2A2FD66345EEEA813E774225 /* 01-01-室內消防栓設備.heic */; };
+		5E25223D2265ED94741ECBF2 /* Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBFC26E8018E0513E37FDB9A /* Calculator.swift */; };
+		5F94129584E3935264090204 /* 07-23-機械排煙區排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 47F50B7F136DF6656A94D0F0 /* 07-23-機械排煙區排煙設備檢核.heic */; };
+		6122BEB8189F305E4C137645 /* 06-32-集合住宅避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = D7383A6BB7E028BCF308E1C0 /* 06-32-集合住宅避難方向指示燈檢核.heic */; };
+		66516FC47D8D2879E2914ACD /* 01-30-室內停車場樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = BEC02B950FF26213E0543FEF /* 01-30-室內停車場樓層與面積設置判定檢核.heic */; };
+		6763F31684D9FDC5272EA5E1 /* 01-03-地下層與無開口樓層判定.heic in Resources */ = {isa = PBXBuildFile; fileRef = 67762C0B45361DEBC5DD94BF /* 01-03-地下層與無開口樓層判定.heic */; };
+		677706A63947F2FAA4730732 /* 06-09-樓梯坡道緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B66F91925557415A866ECFC5 /* 06-09-樓梯坡道緊急照明設備檢核.heic */; };
+		69A2D9E269B875CAEC57E110 /* 01-29-室內停車場自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = DF41F51F7593C7B210DC6620 /* 01-29-室內停車場自動撒水設備檢核.heic */; };
+		69AA6F2853387875AAC85862 /* 05-26-學校教室手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 62E6B84A0D6022437D08F01A /* 05-26-學校教室手動報警設備檢核.heic */; };
+		69B4DD310D016952F41DF1D9 /* 08-04-管理權人設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 03E659FAC5D0DD0AB5B65437 /* 08-04-管理權人設備標示錯誤檢核.heic */; };
+		6A3F9442B6FC1D832270BE7C /* 03-17-管線密集區撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 28026D96AFA8E2AB68A37B8F /* 03-17-管線密集區撒水設備送水口檢核.heic */; };
+		6ABFB1BE2BCF84BE86C72DC1 /* 08-19-滅火器過期設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 121889CFF19C8EE406DB4B98 /* 08-19-滅火器過期設備標示錯誤檢核.heic */; };
+		6ADF53EBC954C6B89AE091D8 /* 04-31-通信機房水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8D6EFFE392E533511D6B2BD4 /* 04-31-通信機房水霧滅火設備檢核.heic */; };
+		6B2946A7FAD3DC33BA9D1BCC /* 07-22-機械排煙區連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 022DFC94192FAF34D609A127 /* 07-22-機械排煙區連結送水管檢核.heic */; };
+		6B84120DF17442BA4E22FFC3 /* 01-02-自動撒水設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = BB70909DE45E7696CDFB8FAE /* 01-02-自動撒水設備.heic */; };
+		6C5137EA38A8B77DFC9303DF /* 06-11-地下層避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 553CDF1C591451E24F25B782 /* 06-11-地下層避難方向指示燈檢核.heic */; };
+		6D153824D15787B6C54A0452 /* 07-04-地下建築連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 286DBF576CAF92653D4D876F /* 07-04-地下建築連結送水管檢核.heic */; };
+		6F4645DECF06EBC602B2F52C /* 04-09-電氣機房二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3B2092634F401A9E2BC534FF /* 04-09-電氣機房二氧化碳滅火設備檢核.heic */; };
+		6F5C175E371E433B8CACABA3 /* 03-08-停車空間撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 2A181876F1286CFA6B18DC39 /* 03-08-停車空間撒水設備送水口檢核.heic */; };
+		6F94BDB7B5022B9FF3AE2149 /* 02-28-學校教室滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = ED6D1914F2DF940AD2FAFEE5 /* 02-28-學校教室滅火器配置檢核.heic */; };
+		6FF5BFA831D42645E462FE65 /* 02-34-旅館樓層滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1E2A86BA0A8BD0FE14226A5B /* 02-34-旅館樓層滅火器配置檢核.heic */; };
+		7202E21FCA1F4399DD14D896 /* 04-15-鍋爐房二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E3FC2A8AB68C323D942D0ACA /* 04-15-鍋爐房二氧化碳滅火設備檢核.heic */; };
+		72490D91FFD0BF52DD0FC2D2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 496E9B827FF8105E345161F6 /* ContentView.swift */; };
+		7297F010F4B2751D13122AA6 /* DesignCalculators.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC72E91755B9071E5950A439 /* DesignCalculators.swift */; };
+		7358661041B3A0828E3561E1 /* 03-25-高架儲存撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7611B4F0E361831224AC9A36 /* 03-25-高架儲存撒水頭淨空檢核.heic */; };
+		73D34F16EAE45A3728803ECE /* 04-10-發電機室水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6785BE38E2A2B6E2A6F2B17D /* 04-10-發電機室水霧滅火設備檢核.heic */; };
+		74C51B6C3505F5B8DB657F8D /* BCRCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49D64A804E613A8C2D8CEA6F /* BCRCalculatorView.swift */; };
+		7583B91D7732A4430AF1A8A7 /* 04-17-廚房排油煙區泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = EF908567772C26DAB60DAB35 /* 04-17-廚房排油煙區泡沫滅火設備檢核.heic */; };
+		75883F6BAD4CCF2179606980 /* 08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8FA66F276A9BDB63A6E4C031 /* 08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic */; };
+		758D3C04B2C2887D7BF4F894 /* 04-06-油類危險區二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9CACF230DF07FFD3C0EA7303 /* 04-06-油類危險區二氧化碳滅火設備檢核.heic */; };
+		75B2301B7D94DF1E7C34004F /* 03-16-管線密集區撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = A89679D4F32F7B4DBE0D1015 /* 03-16-管線密集區撒水頭淨空檢核.heic */; };
+		75D817592DD05B9E3BBDE58B /* 03-09-停車空間撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1A14D1EDC9A47EFA6860FEFA /* 03-09-停車空間撒水設備水源檢核.heic */; };
+		75E8C881FA79409D868BB7CF /* 03-31-裝修天花撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1A94F8308108CDB6A2C15775 /* 03-31-裝修天花撒水頭淨空檢核.heic */; };
+		772AFB12295423B3567E09BD /* 07-15-緊急昇降機間緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 2836801EF1924F6E17FF502B /* 07-15-緊急昇降機間緊急電源插座檢核.heic */; };
+		773316841F486E90DE8A6AF3 /* 05-04-走廊通道火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5231B36967A69C61F94EC9A9 /* 05-04-走廊通道火警自動警報設備檢核.heic */; };
+		773FA2A9B2CB280FDEF5A482 /* 03-18-管線密集區撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 503E3CF7B731B07BFDF718D3 /* 03-18-管線密集區撒水設備水源檢核.heic */; };
+		77BB3FB4A233C4B367F05FD4 /* ResourceJPEG.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8559DCCC411FEDE374003576 /* ResourceJPEG.swift */; };
+		782F7B2B16B3C32605989576 /* 04-18-廚房排油煙區二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5FCF65CBC5850019C4D3780F /* 04-18-廚房排油煙區二氧化碳滅火設備檢核.heic */; };
+		78500DFC5EEEC1E939396C40 /* 03-35-機房空間撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 203FC9E563A1853F553C9C2F /* 03-35-機房空間撒水設備送水口檢核.heic */; };
+		785A18339CB830C90264C523 /* 02-30-學校教室室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 68B3F8C05CEAF38412DB57E5 /* 02-30-學校教室室外消防栓設備檢核.heic */; };
+		791F683B8DC1ED0B6F0A2FC0 /* 06-17-觀眾席避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = D8860499A5EAFC3625DDDEC0 /* 06-17-觀眾席避難方向指示燈檢核.heic */; };
+		79D6CCEF69C49FF5411B3573 /* 05-22-百貨商場火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F1E337B56719898014058B86 /* 05-22-百貨商場火警自動警報設備檢核.heic */; };
+		79F5F34DADAF9EE564D14555 /* 02-03-第二種消防栓箱.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3C53038058A0FB3BCFD27B6B /* 02-03-第二種消防栓箱.heic */; };
+		7B9C754D5331F182C3787F33 /* 06-10-地下層出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 421D8901424F0DD75D41A377 /* 06-10-地下層出口標示燈檢核.heic */; };
+		7CECB381956CC32BECFE7E98 /* 06-02-避難器具種類.heic in Resources */ = {isa = PBXBuildFile; fileRef = 67B11492CFC690F4F97C4965 /* 06-02-避難器具種類.heic */; };
+		7CFA9EB8838FEF19A6F23B47 /* 07-02-連結送水管.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7CBECFA182CFC079003564FF /* 07-02-連結送水管.heic */; };
+		7D4714AC3E36BC72B73591C4 /* FireCalculators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 359DB3C3A65F7A4214DF2835 /* FireCalculators.swift */; };
+		7D4DCE8A088F432F7E47CD76 /* 01-25-學校教室室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3CDE4D32706364DD459474E0 /* 01-25-學校教室室內消防栓設備檢核.heic */; };
+		7DD32284CB05AD127A107E89 /* 06-25-學校教室出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C43CB39151233E0285DABFAA /* 06-25-學校教室出口標示燈檢核.heic */; };
+		7E060835DDC80F27B89A195A /* 05-15-電梯昇降路緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3AA6812CC8A1C07D54C35DA9 /* 05-15-電梯昇降路緊急廣播設備檢核.heic */; };
+		7EA6C5C1AD077BC50CD44CB0 /* RegulatoryResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ADB3DAD6F9447E8CBF2C5B8 /* RegulatoryResource.swift */; };
+		7F8CB91354B99CD871E3D5EE /* 01-27-學校教室樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0E07C006AF9B799758BFFFB4 /* 01-27-學校教室樓層與面積設置判定檢核.heic */; };
+		7F923C2D64F9DC0B646154D1 /* FullTextHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E9619F6D6A83BF49841B2B /* FullTextHomeView.swift */; };
+		8145039A44B2F3D255B28220 /* 08-18-出口燈遮蔽常見遮蔽缺失檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = AEC4BA12EC840356E0296BDE /* 08-18-出口燈遮蔽常見遮蔽缺失檢核.heic */; };
+		81D2A838FA8FDC4EA61E88C1 /* 01-07-無開口樓層室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9DD9C267A81C4A7D0DC06DBF /* 01-07-無開口樓層室內消防栓設備檢核.heic */; };
+		82A29A7FF331840C76C8E646 /* 01-26-學校教室自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9E512EACE55579E4CC5BDC90 /* 01-26-學校教室自動撒水設備檢核.heic */; };
+		8471ADC34CB65EEFBBD45C2A /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 902961F721F0814664555FBE /* GalleryView.swift */; };
+		874B777BCE7F5CEA8F340576 /* 06-33-集合住宅緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1043F0632374FC1F006BC4EE /* 06-33-集合住宅緊急照明設備檢核.heic */; };
+		882FEC25E94CE568065CFB18 /* 04-04-油類危險區水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = A95DF1B11A2527993ED4026C /* 04-04-油類危險區水霧滅火設備檢核.heic */; };
+		8841F3D0A75ACFAEA31BFD27 /* 06-35-工廠空間避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 702478E1DBD1DFC8FC823160 /* 06-35-工廠空間避難方向指示燈檢核.heic */; };
+		88A4AF85887759452008EDCC /* TaiwanBuildingCodeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D26EA0C66359E34E1C05341 /* TaiwanBuildingCodeApp.swift */; };
+		88F6A2D92FD80A165BF0DC73 /* 06-21-旅館客房緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 2BB70B234706649B4395B6D8 /* 06-21-旅館客房緊急照明設備檢核.heic */; };
+		8AA167A4ACC38D3132B327E0 /* 04-11-發電機室泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0AA9EEC5877440D6722C297A /* 04-11-發電機室泡沫滅火設備檢核.heic */; };
+		8B5623FCC899867BB01FB7CB /* ProfessionalTool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CE63B668B60543AEFC0C0ED /* ProfessionalTool.swift */; };
+		8B629CA11FF2CEE77DDF7173 /* 03-22-無開口樓層撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6F12466A8FE435A56F91A8CB /* 03-22-無開口樓層撒水頭淨空檢核.heic */; };
+		90452D5F903758F0A0ABC0C1 /* 08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5EE5F2D01BA41993F0E47E04 /* 08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic */; };
+		90B02BFAC3BA739BADEECA49 /* 02-08-電氣機房第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5D0100482E26EEB3A695552F /* 02-08-電氣機房第一種消防栓箱檢核.heic */; };
+		92565FAFEAEA292A398963F0 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0888C990F668E586484B994F /* PaywallView.swift */; };
+		94CCC9B8D849D6C5E896C6A9 /* 04-30-變電設備二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 684E493E33913D12C405C6D8 /* 04-30-變電設備二氧化碳滅火設備檢核.heic */; };
+		963248F04D078E4A58DBBDA7 /* IsoIconsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A53ACC0BF0DBCB3903C81D1F /* IsoIconsView.swift */; };
+		9735F4B230B94704C523C7A9 /* 03-12-走廊轉角撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 68BBFA6F7A5C49BAC95C2D71 /* 03-12-走廊轉角撒水設備水源檢核.heic */; };
+		9781D4C8C17695E328869B56 /* 03-10-走廊轉角撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6268B3B69621D59073B4D323 /* 03-10-走廊轉角撒水頭淨空檢核.heic */; };
+		97F704CBCC2D6704D9B03222 /* 01-28-室內停車場室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 14DB0201D2FFA581E3757AD1 /* 01-28-室內停車場室內消防栓設備檢核.heic */; };
+		9811FCEE4ADD95C9F1D219AA /* 01-05-地下層自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 687A24A7CFBC802E4785044F /* 01-05-地下層自動撒水設備檢核.heic */; };
+		99582D3FB55DC170AC902784 /* 06-30-百貨商場緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 2FD16060DCA41A1CC07D781B /* 06-30-百貨商場緊急照明設備檢核.heic */; };
+		9E89DD0B3FED50EF7681EAE8 /* FARCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 467F7A3E4FEEACACB84483D8 /* FARCalculatorView.swift */; };
+		9ED3D9889AE9BF211ACBDA81 /* 01-18-百貨商場樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 800EE2A0C9AEB56807412AFB /* 01-18-百貨商場樓層與面積設置判定檢核.heic */; };
+		A284A92352F38A1A2857A83C /* 05-07-樓梯間火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 14D25E0ACE78924D3FA3F8F5 /* 05-07-樓梯間火警自動警報設備檢核.heic */; };
+		A532AC191E5552856DE5B379 /* 07-12-特別安全梯緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = DFA160BED7AF7D3220810996 /* 07-12-特別安全梯緊急電源插座檢核.heic */; };
+		A60FCE9B292D3C7A8A6CD2B7 /* 08-13-消防栓箱遮蔽設備標示錯誤檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7B8B83985C06DDBFB4902046 /* 08-13-消防栓箱遮蔽設備標示錯誤檢核.heic */; };
+		A6772FF0FBC95B9F9FD7DC24 /* 03-23-無開口樓層撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B1292921EC658D37CCE43031 /* 03-23-無開口樓層撒水設備送水口檢核.heic */; };
+		A69B4CDDCB1290EF7E5202BB /* FloorAreaCalculatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A1AF2CFE71995964F5E37B /* FloorAreaCalculatorView.swift */; };
+		A6B2A005B0DBFD4DEB4AD0BF /* 04-16-廚房排油煙區水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7E31C5F296DA26670EC72583 /* 04-16-廚房排油煙區水霧滅火設備檢核.heic */; };
+		A6D8BB85F5CCE4B1415CFDC9 /* 03-30-挑空空間撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 43BE24A08677E6058E51C548 /* 03-30-挑空空間撒水設備水源檢核.heic */; };
+		A761E61322A95FB045351F19 /* 02-11-廚房火源第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9DD75A4D7984267FF7A1B359 /* 02-11-廚房火源第一種消防栓箱檢核.heic */; };
+		A85ABD32E4EB570A69E35A18 /* 02-06-地下層室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 28299D8B628EB608BE98F9BC /* 02-06-地下層室外消防栓設備檢核.heic */; };
+		A89722428CC3246D0D65885A /* 08-09-設備標示常見遮蔽缺失檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = EA8D282ED57D1E7B069999C6 /* 08-09-設備標示常見遮蔽缺失檢核.heic */; };
+		A8BE67866D0373A2F8DC6231 /* 01-06-地下層樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 89158ED33D6731AF95711EAE /* 01-06-地下層樓層與面積設置判定檢核.heic */; };
+		A9D45F2F073A53B36485DF6F /* 05-19-醫療機構火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 774CC3EF1FA8947D582CDD1B /* 05-19-醫療機構火警自動警報設備檢核.heic */; };
+		A9F63EF67CBF695BE7AD2BE1 /* 02-04-地下層滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3CFFAB4DBD0E22D093AC2D3C /* 02-04-地下層滅火器配置檢核.heic */; };
+		AA2B81CE1BFE0959A9E91811 /* 01-19-旅館客房室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 96E9B13198B57209F6AAAE2A /* 01-19-旅館客房室內消防栓設備檢核.heic */; };
+		AADD568BE6A0CB11B84D84E7 /* 05-10-管道間火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 55E3633E671F949B31841659 /* 05-10-管道間火警自動警報設備檢核.heic */; };
+		AB53A843F8C5A035DD899545 /* 06-22-醫療機構出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3C3B44D5E42892D9B3C154A2 /* 06-22-醫療機構出口標示燈檢核.heic */; };
+		AC4899E368A89958BE2F9EAF /* FireDecisionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEB935311092BFB98830ADA1 /* FireDecisionView.swift */; };
+		AE9AD31130AA489F8CF32CFD /* 03-06-倉庫貨架撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7ABA4AA0F596A9559AE1301B /* 03-06-倉庫貨架撒水設備水源檢核.heic */; };
+		AEFC82CB164375AB130FAE62 /* 02-20-工廠作業第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5E679686B78C772E391AC5F3 /* 02-20-工廠作業第一種消防栓箱檢核.heic */; };
+		B06A72087DA1192565DD57E8 /* 06-08-樓梯坡道避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F1802A71D1A6D754A7903E12 /* 06-08-樓梯坡道避難方向指示燈檢核.heic */; };
+		B19CAB0FC54201F69D497CA2 /* 02-14-放映室第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0C6D0BAB567D3501E90C4EDA /* 02-14-放映室第一種消防栓箱檢核.heic */; };
+		B2A76EC3469A7CCB2C7E4508 /* 05-11-管道間手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4802A50E5381837B8F555F42 /* 05-11-管道間手動報警設備檢核.heic */; };
+		B4B8AA77ADEDAC87805805FD /* 04-24-倉儲空間二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 691092147971D94398DCC6BF /* 04-24-倉儲空間二氧化碳滅火設備檢核.heic */; };
+		B4C03D8C5DE587DB05456946 /* 04-12-發電機室二氧化碳滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 850B7063816D6E096DFFF90A /* 04-12-發電機室二氧化碳滅火設備檢核.heic */; };
+		B533F86D0F61D18127C6186B /* 01-20-旅館客房自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 47ADECE37B119A71A97CE1AB /* 01-20-旅館客房自動撒水設備檢核.heic */; };
+		B56F3B664932EDEA8918EE66 /* 01-04-地下層室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E52DA3BB08E2332AFCEBB7A8 /* 01-04-地下層室內消防栓設備檢核.heic */; };
+		B59BE5A9D754A7E865254E3E /* 07-25-防煙區劃連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8C87FB4C23FF74689C220B0C /* 07-25-防煙區劃連結送水管檢核.heic */; };
+		B7FB03CA20AEC5F7F3B393B4 /* 02-22-倉庫空間滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E951BF8A9B7DF18AB413A872 /* 02-22-倉庫空間滅火器配置檢核.heic */; };
+		B88F4C012333A6A14C557C70 /* Configuration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = E14AD869B794B44E28D99178 /* Configuration.storekit */; };
+		B9BE6CB8A2064F8B0FFEA2B8 /* 03-39-百貨商場撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 10ED9F3E6F62853E85F6B9CE /* 03-39-百貨商場撒水設備水源檢核.heic */; };
+		BA071ABD4663491B7C4394C3 /* 08-17-出口燈遮蔽檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 924EB04B4FA1F39368118500 /* 08-17-出口燈遮蔽檢修申報流程檢核.heic */; };
+		BB17D65A3245BB767682725D /* 06-20-旅館客房避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 69217833E3DB91C3B659B592 /* 06-20-旅館客房避難方向指示燈檢核.heic */; };
+		BB7B66EF1EC0108E30ABA55B /* 07-18-消防車動線緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 146FBCE42DD09BCFEC322E01 /* 07-18-消防車動線緊急電源插座檢核.heic */; };
+		BC9E3F9F66E579B73F1BC4EF /* 05-09-樓梯間緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F16F91F7F006EB34B0F7E796 /* 05-09-樓梯間緊急廣播設備檢核.heic */; };
+		BCCE9DF0054F302AB7A1B764 /* CalculatorsHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22A2C175A89A8AEB6949C87 /* CalculatorsHomeView.swift */; };
+		BDCB6FED08B15E01234B31DB /* 05-03-緊急廣播設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = D74F09CB069F5A5A89788E40 /* 05-03-緊急廣播設備.heic */; };
+		C0E4BFD99C5DFE88435A7781 /* 07-19-屋頂平台連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5FBB857D8F1568D1A5558022 /* 07-19-屋頂平台連結送水管檢核.heic */; };
+		C1FCDF529525C1EE8B01FA3C /* 07-17-消防車動線排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = A3DD4D2782213DA2B01AE840 /* 07-17-消防車動線排煙設備檢核.heic */; };
+		C454D594FB510412455DF5C5 /* 01-22-醫療機構室內消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0A5D00BA656DE276ADBABB5F /* 01-22-醫療機構室內消防栓設備檢核.heic */; };
+		C6761E1A23E63C420A1ABBEC /* 06-15-無開口樓層緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FDBDFF10F1493F396FAA1794 /* 06-15-無開口樓層緊急照明設備檢核.heic */; };
+		C6E541CA50E69F0F1762B12F /* 03-02-撒水設備送水口.heic in Resources */ = {isa = PBXBuildFile; fileRef = CEA96774132DDA9CD19A7C21 /* 03-02-撒水設備送水口.heic */; };
+		C88851BA6564559DB1D1313C /* 06-01-出口標示燈與避難方向指示燈.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6543ED0C6ECBAE1F714628BB /* 06-01-出口標示燈與避難方向指示燈.heic */; };
+		C9BB93A322F29B4354AE483E /* 05-14-電梯昇降路手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6EFCF763B9A4A2AA1BA2FB09 /* 05-14-電梯昇降路手動報警設備檢核.heic */; };
+		CAFD8D87D1EF9FA055F53EA0 /* StructCalculators.swift in Sources */ = {isa = PBXBuildFile; fileRef = B452AC59E3D5DE0409EA28DA /* StructCalculators.swift */; };
+		CC1A5D70CB5FB68EAB90FC2A /* 08-03-常見遮蔽缺失.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4B0E402014EB5AECF8EBA2CA /* 08-03-常見遮蔽缺失.heic */; };
+		CEB5CABCEE2F63B84A302964 /* 05-02-手動報警設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = 71E60E5A46E857083447AAFE /* 05-02-手動報警設備.heic */; };
+		CF371DCB5F027F8EA8D94670 /* 05-16-旅館客房火警自動警報設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5DE09772C640484D18417633 /* 05-16-旅館客房火警自動警報設備檢核.heic */; };
+		CFB59EA6AA08FB423AE40DCE /* 01-12-高層建築樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B574A38C66C3DF9156F8EBDD /* 01-12-高層建築樓層與面積設置判定檢核.heic */; };
+		D03F837C149E50DDEBD7B651 /* 01-23-醫療機構自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5B1C52074013DE583E7FD93E /* 01-23-醫療機構自動撒水設備檢核.heic */; };
+		D07DD599B603D221FF7822FF /* 04-28-變電設備水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 144541B228A6F4573E224BA7 /* 04-28-變電設備水霧滅火設備檢核.heic */; };
+		D0BCA2F6B906B2C6A0DB5970 /* 04-08-電氣機房泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8D2FCF992F1B835A6960421B /* 04-08-電氣機房泡沫滅火設備檢核.heic */; };
+		D0F3F6D53B456258AE053C3B /* 04-22-倉儲空間水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = AA0FF00E4693E1409F832B39 /* 04-22-倉儲空間水霧滅火設備檢核.heic */; };
+		D2D9DD26186BC8CBD2C9C2AF /* 05-05-走廊通道手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0F397AA86A2F4E8B035FBE6E /* 05-05-走廊通道手動報警設備檢核.heic */; };
+		D30E2BBC8B4743CF1CDFA0AD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D2C547DE3340835F7348567C /* Assets.xcassets */; };
+		D5035CA6B725862D81A30455 /* 02-05-地下層第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1B88ED2FFD5CEF753EBB2A6A /* 02-05-地下層第一種消防栓箱檢核.heic */; };
+		D663A0149DA90894598EF541 /* 02-16-商場賣場滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 9340EC1C3A3341F561C5B8AE /* 02-16-商場賣場滅火器配置檢核.heic */; };
+		D6E041AE22B8EC408EED0837 /* 05-12-管道間緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1D16E524F49B2332903047E3 /* 05-12-管道間緊急廣播設備檢核.heic */; };
+		D74C6757C7D102533DCED9A5 /* 06-14-無開口樓層避難方向指示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4B432BF759B0A75C529DD303 /* 06-14-無開口樓層避難方向指示燈檢核.heic */; };
+		D771940893F5948690F3440A /* 05-29-停車空間手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4E077F018BF7CDE2BBBA858F /* 05-29-停車空間手動報警設備檢核.heic */; };
+		D809D914940A8E48782203EC /* 06-28-百貨商場出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = BF494E88F31C776609F2FF6D /* 06-28-百貨商場出口標示燈檢核.heic */; };
+		D8C5FCFFCDD1FE716815BE6E /* 06-13-無開口樓層出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 74DD63947BD3F2A3E71AA1D4 /* 06-13-無開口樓層出口標示燈檢核.heic */; };
+		DA1E68FFBF5DDA7C85101ACE /* 01-24-醫療機構樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 06BB440B3E2025F6E2507699 /* 01-24-醫療機構樓層與面積設置判定檢核.heic */; };
+		DAC8C2EE661AAD992167BB69 /* 07-08-地下層排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FA389C47A003072B7D59C379 /* 07-08-地下層排煙設備檢核.heic */; };
+		DB0F7CB7F2C00486A45FF12E /* 03-38-百貨商場撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 82786D9463BD87655BE2F571 /* 03-38-百貨商場撒水設備送水口檢核.heic */; };
+		DB994D76A8F9A6B0A279BD1A /* ArticleDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B58622B0BC3AA8A4A59E079 /* ArticleDetailView.swift */; };
+		DBD76F1FB775D56FC0C5FD60 /* 08-08-設備標示檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3E9DB4E281C203922B78FDEA /* 08-08-設備標示檢修申報流程檢核.heic */; };
+		DCFC0DA5C63D12F99D52A27E /* 03-03-撒水設備水源.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1FC13CBB9212AA7F0B13A620 /* 03-03-撒水設備水源.heic */; };
+		DD2B81DDDEA3ED06AA929E37 /* 04-19-機械停車水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = FF762D7C1C7F353D08EF3854 /* 04-19-機械停車水霧滅火設備檢核.heic */; };
+		DD2E0C428AFC4B1B6432F71A /* 05-21-醫療機構緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 8AC9C43C4EBCA3B5B85CCB71 /* 05-21-醫療機構緊急廣播設備檢核.heic */; };
+		DD5582B6BD17E347CCF27335 /* 01-08-無開口樓層自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4B91C272EC487B2CC49B6F07 /* 01-08-無開口樓層自動撒水設備檢核.heic */; };
+		DD7BA8628641FB8C8E358FD1 /* 01-15-複合用途樓層與面積設置判定檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 306F473A35A2A5D96419D7A3 /* 01-15-複合用途樓層與面積設置判定檢核.heic */; };
+		E235C5C03DA89BAA0744E210 /* 07-06-地下建築緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 1F6BD833B4BE87478C09205A /* 07-06-地下建築緊急電源插座檢核.heic */; };
+		E2B94540033C3253327359D6 /* 04-34-資料機房水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 72A6A9DD54D19AC7B0660237 /* 04-34-資料機房水霧滅火設備檢核.heic */; };
+		E3625B5BB0D08308EE765E64 /* 07-21-屋頂平台緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 51EDB41187FED68026939C20 /* 07-21-屋頂平台緊急電源插座檢核.heic */; };
+		E396D2DB6E0847D209384F35 /* ProfessionalToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E634659F523D71EDED48E5B /* ProfessionalToolsView.swift */; };
+		E4092505FD1243E856E885BD /* 05-08-樓梯間手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C3450999E41879F2E5A8F716 /* 05-08-樓梯間手動報警設備檢核.heic */; };
+		E4223881C4001C1C946947E0 /* 03-28-挑空空間撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E31ADAFEE969C033B8C29DDC /* 03-28-挑空空間撒水頭淨空檢核.heic */; };
+		E597862DE1B8107C80A4E2D5 /* 08-01-設備標示錯誤.heic in Resources */ = {isa = PBXBuildFile; fileRef = CB288DBD9AAD24C59E357FD0 /* 08-01-設備標示錯誤.heic */; };
+		E5C98AD7C50B457F402CA08F /* 04-05-油類危險區泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 763F3CF77E34066211DE3432 /* 04-05-油類危險區泡沫滅火設備檢核.heic */; };
+		E6A573803465B78B382A6BBC /* 02-01-滅火器設置場所.heic in Resources */ = {isa = PBXBuildFile; fileRef = C124273F789B964BA3269A59 /* 02-01-滅火器設置場所.heic */; };
+		E6D20808FED28E392426ADEA /* 07-13-緊急昇降機間連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 4A42FF8FE42A337FD2C140FE /* 07-13-緊急昇降機間連結送水管檢核.heic */; };
+		E7B41C76338EF2DE2FBEA92E /* 08-06-管理權人常見遮蔽缺失檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 5CEDE4287E61C5B99230B70D /* 08-06-管理權人常見遮蔽缺失檢核.heic */; };
+		E7C2687B25CD1B6814EAE4B7 /* 07-09-地下層緊急電源插座檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 73D419630E2FBEDD4F383B72 /* 07-09-地下層緊急電源插座檢核.heic */; };
+		EAA7FF594601C4A726FB20CD /* EquipCalculators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53DCAACC22DB6E3726802204 /* EquipCalculators.swift */; };
+		EADEA5D68E83B1C836D43400 /* 03-32-裝修天花撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 90CB33547A9810DBF643B340 /* 03-32-裝修天花撒水設備送水口檢核.heic */; };
+		EC6EA4DE7130FE57411B20F2 /* 05-17-旅館客房手動報警設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 6593261155183D6969961780 /* 05-17-旅館客房手動報警設備檢核.heic */; };
+		EE2B5F765F9FEE85BAF09E3B /* IsoHouseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F1E02FF488D39176D3F1E08 /* IsoHouseView.swift */; };
+		EF9AE1318B42480A54D6BCB6 /* 06-04-走廊轉角出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 97D0FC3AF98915138D222010 /* 06-04-走廊轉角出口標示燈檢核.heic */; };
+		EFA80205F58FFAB0D7D904D9 /* 06-12-地下層緊急照明設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B21AE82183AD231F279031DC /* 06-12-地下層緊急照明設備檢核.heic */; };
+		F04CF8949C6656FB6999055B /* 04-14-鍋爐房泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = C1AB9FE10D45E7DB10B4D9AC /* 04-14-鍋爐房泡沫滅火設備檢核.heic */; };
+		F0A68533A02C88AA2BE3A9B7 /* 03-15-辦公室天花撒水設備水源檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = CD778FC77B1FA6E92B8C057B /* 03-15-辦公室天花撒水設備水源檢核.heic */; };
+		F0C6B0CAE904B58598350520 /* 07-05-地下建築排煙設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 16E3544656C9CF8E16885DC2 /* 07-05-地下建築排煙設備檢核.heic */; };
+		F27D4D53DF71C029CC2533B6 /* 02-15-放映室室外消防栓設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7CE5BF9FAA40D5CBB78F682F /* 02-15-放映室室外消防栓設備檢核.heic */; };
+		F2BAD1CB32C04CCA634A601D /* 03-11-走廊轉角撒水設備送水口檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = AAC691AFEBFBC7D387FA9853 /* 03-11-走廊轉角撒水設備送水口檢核.heic */; };
+		F2E4AC85DB9CC3B110D56690 /* 02-29-學校教室第一種消防栓箱檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F5070F3D6F9871300523D1DA /* 02-29-學校教室第一種消防栓箱檢核.heic */; };
+		F2E684AF3B4A6996D33CD8D3 /* 03-13-辦公室天花撒水頭淨空檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B8A7237C58AD65F03E27CA18 /* 03-13-辦公室天花撒水頭淨空檢核.heic */; };
+		F3369C54576F8FBAAED207A0 /* 06-31-集合住宅出口標示燈檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = B3038ED8589B882B9BDBB30A /* 06-31-集合住宅出口標示燈檢核.heic */; };
+		F3A7C692D361DDDF57B24901 /* ArticleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173A19AF22C6CC974247850D /* ArticleData.swift */; };
+		F3FC9BD4F6B50B1E976FB787 /* 08-11-撒水頭遮蔽檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 7E7BDC7193821423BCBFD036 /* 08-11-撒水頭遮蔽檢修申報流程檢核.heic */; };
+		F54F85E0717D1BA7252C1A5A /* 04-26-化學品儲放泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 58E62C3B2A31FCCDAEDB068B /* 04-26-化學品儲放泡沫滅火設備檢核.heic */; };
+		F67FBD38FA0E3EEBAAD7CE11 /* 05-06-走廊通道緊急廣播設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = CC8FF1913BC51E2D48587D57 /* 05-06-走廊通道緊急廣播設備檢核.heic */; };
+		F92AF8A3774C97DA1F8B7649 /* 08-05-管理權人檢修申報流程檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3D2AB6F3D62AD81E29297836 /* 08-05-管理權人檢修申報流程檢核.heic */; };
+		F94FC9564BBB9F8A5F3E03B1 /* 03-04-流水檢知裝置.heic in Resources */ = {isa = PBXBuildFile; fileRef = 0D228AE20056E9862D93AE09 /* 03-04-流水檢知裝置.heic */; };
+		F99CD2824FB380D67A82582E /* 04-02-泡沫滅火設備.heic in Resources */ = {isa = PBXBuildFile; fileRef = 348A918798B1D51DE77A0B77 /* 04-02-泡沫滅火設備.heic */; };
+		F9D05433A0794EEC6503E002 /* 01-14-複合用途自動撒水設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = F20D0DE024F55C58CCDEF3CB /* 01-14-複合用途自動撒水設備檢核.heic */; };
+		FCE653FBD426365E9E78DF48 /* BookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CF26C98CA70FBC34BFB8BC1 /* BookmarkStore.swift */; };
+		FD175369DB187C2853DDFC70 /* 04-25-化學品儲放水霧滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = E942CF9C6181C54056044018 /* 04-25-化學品儲放水霧滅火設備檢核.heic */; };
+		FD802A72AADAC0DEFD382EDD /* 02-31-辦公室滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 062BFB1AFB6BE25AC2A23B05 /* 02-31-辦公室滅火器配置檢核.heic */; };
+		FE74BC485CD0E225A304CD13 /* 02-19-工廠作業滅火器配置檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 3D6F9875E2C8D11742CF1E61 /* 02-19-工廠作業滅火器配置檢核.heic */; };
+		FEA5A62458068BC033EEAE64 /* 04-29-變電設備泡沫滅火設備檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 03AB4AFAE800BA2C9B2AFC20 /* 04-29-變電設備泡沫滅火設備檢核.heic */; };
+		FEE378ECCA5A9AA6297724E4 /* 07-07-地下層連結送水管檢核.heic in Resources */ = {isa = PBXBuildFile; fileRef = 382D16953C578A3E43610E66 /* 07-07-地下層連結送水管檢核.heic */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		01F56478B1FB9C83E1071A93 /* 04-23-倉儲空間泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-23-倉儲空間泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		022DFC94192FAF34D609A127 /* 07-22-機械排煙區連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-22-機械排煙區連結送水管檢核.heic"; sourceTree = "<group>"; };
+		029160B421335D2C2E6EC36C /* 05-20-醫療機構手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-20-醫療機構手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		03AB4AFAE800BA2C9B2AFC20 /* 04-29-變電設備泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-29-變電設備泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		03E659FAC5D0DD0AB5B65437 /* 08-04-管理權人設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-04-管理權人設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		062BFB1AFB6BE25AC2A23B05 /* 02-31-辦公室滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-31-辦公室滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		06BB440B3E2025F6E2507699 /* 01-24-醫療機構樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-24-醫療機構樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		0888C990F668E586484B994F /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		092A32AD74264417459EBABC /* 08-16-出口燈遮蔽設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-16-出口燈遮蔽設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		0A5D00BA656DE276ADBABB5F /* 01-22-醫療機構室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-22-醫療機構室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		0AA9EEC5877440D6722C297A /* 04-11-發電機室泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-11-發電機室泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		0C6D0BAB567D3501E90C4EDA /* 02-14-放映室第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-14-放映室第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		0CE63B668B60543AEFC0C0ED /* ProfessionalTool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalTool.swift; sourceTree = "<group>"; };
+		0D228AE20056E9862D93AE09 /* 03-04-流水檢知裝置.heic */ = {isa = PBXFileReference; path = "03-04-流水檢知裝置.heic"; sourceTree = "<group>"; };
+		0E07C006AF9B799758BFFFB4 /* 01-27-學校教室樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-27-學校教室樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		0F397AA86A2F4E8B035FBE6E /* 05-05-走廊通道手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-05-走廊通道手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		1043F0632374FC1F006BC4EE /* 06-33-集合住宅緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-33-集合住宅緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		10ED9F3E6F62853E85F6B9CE /* 03-39-百貨商場撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-39-百貨商場撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		121889CFF19C8EE406DB4B98 /* 08-19-滅火器過期設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-19-滅火器過期設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		134207F158C569F51071B2EE /* 01-11-高層建築自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-11-高層建築自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		144541B228A6F4573E224BA7 /* 04-28-變電設備水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-28-變電設備水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		146FBCE42DD09BCFEC322E01 /* 07-18-消防車動線緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-18-消防車動線緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		14D25E0ACE78924D3FA3F8F5 /* 05-07-樓梯間火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-07-樓梯間火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		14DB0201D2FFA581E3757AD1 /* 01-28-室內停車場室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-28-室內停車場室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		163189A0CF4E3F8A68D54535 /* 03-29-挑空空間撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-29-挑空空間撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		16E3544656C9CF8E16885DC2 /* 07-05-地下建築排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-05-地下建築排煙設備檢核.heic"; sourceTree = "<group>"; };
+		173A19AF22C6CC974247850D /* ArticleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleData.swift; sourceTree = "<group>"; };
+		18C8D03CCE42E8CD3BC95D1D /* 07-20-屋頂平台排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-20-屋頂平台排煙設備檢核.heic"; sourceTree = "<group>"; };
+		1A14D1EDC9A47EFA6860FEFA /* 03-09-停車空間撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-09-停車空間撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		1A94F8308108CDB6A2C15775 /* 03-31-裝修天花撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-31-裝修天花撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		1ADB3DAD6F9447E8CBF2C5B8 /* RegulatoryResource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegulatoryResource.swift; sourceTree = "<group>"; };
+		1B524E3E56A687F18D23E11A /* 06-18-觀眾席緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-18-觀眾席緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		1B88ED2FFD5CEF753EBB2A6A /* 02-05-地下層第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-05-地下層第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		1D16E524F49B2332903047E3 /* 05-12-管道間緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-12-管道間緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		1D26EA0C66359E34E1C05341 /* TaiwanBuildingCodeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaiwanBuildingCodeApp.swift; sourceTree = "<group>"; };
+		1E2A86BA0A8BD0FE14226A5B /* 02-34-旅館樓層滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-34-旅館樓層滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		1F6BD833B4BE87478C09205A /* 07-06-地下建築緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-06-地下建築緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		1FC13CBB9212AA7F0B13A620 /* 03-03-撒水設備水源.heic */ = {isa = PBXFileReference; path = "03-03-撒水設備水源.heic"; sourceTree = "<group>"; };
+		203FC9E563A1853F553C9C2F /* 03-35-機房空間撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-35-機房空間撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		25D34AE41162E7E74F5130B8 /* 01-16-百貨商場室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-16-百貨商場室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		28026D96AFA8E2AB68A37B8F /* 03-17-管線密集區撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-17-管線密集區撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		28299D8B628EB608BE98F9BC /* 02-06-地下層室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-06-地下層室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		2836801EF1924F6E17FF502B /* 07-15-緊急昇降機間緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-15-緊急昇降機間緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		286A968BADB774381CAFC1F3 /* 02-23-倉庫空間第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-23-倉庫空間第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		286DBF576CAF92653D4D876F /* 07-04-地下建築連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-04-地下建築連結送水管檢核.heic"; sourceTree = "<group>"; };
+		2A181876F1286CFA6B18DC39 /* 03-08-停車空間撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-08-停車空間撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		2A2FD66345EEEA813E774225 /* 01-01-室內消防栓設備.heic */ = {isa = PBXFileReference; path = "01-01-室內消防栓設備.heic"; sourceTree = "<group>"; };
+		2B58622B0BC3AA8A4A59E079 /* ArticleDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleDetailView.swift; sourceTree = "<group>"; };
+		2BB70B234706649B4395B6D8 /* 06-21-旅館客房緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-21-旅館客房緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		2E634659F523D71EDED48E5B /* ProfessionalToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfessionalToolsView.swift; sourceTree = "<group>"; };
+		2FD16060DCA41A1CC07D781B /* 06-30-百貨商場緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-30-百貨商場緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		306F473A35A2A5D96419D7A3 /* 01-15-複合用途樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-15-複合用途樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		32040B70C4768BECB8BFA245 /* 03-34-機房空間撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-34-機房空間撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		3286C163860E0FEBD06D5E19 /* 02-24-倉庫空間室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-24-倉庫空間室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		348A918798B1D51DE77A0B77 /* 04-02-泡沫滅火設備.heic */ = {isa = PBXFileReference; path = "04-02-泡沫滅火設備.heic"; sourceTree = "<group>"; };
+		359DB3C3A65F7A4214DF2835 /* FireCalculators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireCalculators.swift; sourceTree = "<group>"; };
+		382D16953C578A3E43610E66 /* 07-07-地下層連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-07-地下層連結送水管檢核.heic"; sourceTree = "<group>"; };
+		3A45BB9FA674DD864CA1CDE6 /* 08-20-滅火器過期檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-20-滅火器過期檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		3A46D2F8BCF3BA1D9697540A /* 05-18-旅館客房緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-18-旅館客房緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		3AA6812CC8A1C07D54C35DA9 /* 05-15-電梯昇降路緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-15-電梯昇降路緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		3B2092634F401A9E2BC534FF /* 04-09-電氣機房二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-09-電氣機房二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		3C3B44D5E42892D9B3C154A2 /* 06-22-醫療機構出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-22-醫療機構出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		3C53038058A0FB3BCFD27B6B /* 02-03-第二種消防栓箱.heic */ = {isa = PBXFileReference; path = "02-03-第二種消防栓箱.heic"; sourceTree = "<group>"; };
+		3CDE4D32706364DD459474E0 /* 01-25-學校教室室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-25-學校教室室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		3CF26C98CA70FBC34BFB8BC1 /* BookmarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkStore.swift; sourceTree = "<group>"; };
+		3CFFAB4DBD0E22D093AC2D3C /* 02-04-地下層滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-04-地下層滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		3D2AB6F3D62AD81E29297836 /* 08-05-管理權人檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-05-管理權人檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		3D6917A22EAE608E70DF15D3 /* IAPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAPManager.swift; sourceTree = "<group>"; };
+		3D6F9875E2C8D11742CF1E61 /* 02-19-工廠作業滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-19-工廠作業滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		3D8F7BF0F7B9BB5792675065 /* 02-33-辦公室室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-33-辦公室室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		3E9DB4E281C203922B78FDEA /* 08-08-設備標示檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-08-設備標示檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		3ED635EEAA8D8D786CCBEE3A /* 02-13-放映室滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-13-放映室滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		421D8901424F0DD75D41A377 /* 06-10-地下層出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-10-地下層出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		4334E1960A7568690AFCD5C6 /* 03-20-地下層撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-20-地下層撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		43BE24A08677E6058E51C548 /* 03-30-挑空空間撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-30-挑空空間撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		43EC91CF906DDBF14FAB11E8 /* 04-27-化學品儲放二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-27-化學品儲放二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		460D8F001AD2952EF1E6188C /* 04-33-通信機房二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-33-通信機房二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		467B61B5122A0199FB896576 /* .fuse_hidden0000001700000009 */ = {isa = PBXFileReference; path = .fuse_hidden0000001700000009; sourceTree = "<group>"; };
+		467F7A3E4FEEACACB84483D8 /* FARCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FARCalculatorView.swift; sourceTree = "<group>"; };
+		47ADECE37B119A71A97CE1AB /* 01-20-旅館客房自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-20-旅館客房自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		47F50B7F136DF6656A94D0F0 /* 07-23-機械排煙區排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-23-機械排煙區排煙設備檢核.heic"; sourceTree = "<group>"; };
+		4802A50E5381837B8F555F42 /* 05-11-管道間手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-11-管道間手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		496E9B827FF8105E345161F6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		49A1AF2CFE71995964F5E37B /* FloorAreaCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloorAreaCalculatorView.swift; sourceTree = "<group>"; };
+		49D64A804E613A8C2D8CEA6F /* BCRCalculatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCRCalculatorView.swift; sourceTree = "<group>"; };
+		4A42FF8FE42A337FD2C140FE /* 07-13-緊急昇降機間連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-13-緊急昇降機間連結送水管檢核.heic"; sourceTree = "<group>"; };
+		4B0E402014EB5AECF8EBA2CA /* 08-03-常見遮蔽缺失.heic */ = {isa = PBXFileReference; path = "08-03-常見遮蔽缺失.heic"; sourceTree = "<group>"; };
+		4B432BF759B0A75C529DD303 /* 06-14-無開口樓層避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-14-無開口樓層避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		4B91C272EC487B2CC49B6F07 /* 01-08-無開口樓層自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-08-無開口樓層自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		4CD8BE2BBF3858A931BDA78C /* 03-05-倉庫貨架撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-05-倉庫貨架撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		4D2C8FC92E7BDAA7D32B38BA /* 06-16-觀眾席出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-16-觀眾席出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		4E077F018BF7CDE2BBBA858F /* 05-29-停車空間手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-29-停車空間手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		4EB53D2389A432E397B4BF82 /* RegulatoryResourcesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegulatoryResourcesView.swift; sourceTree = "<group>"; };
+		4F9F1439970FFE384EE1F533 /* 02-21-工廠作業室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-21-工廠作業室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		503E3CF7B731B07BFDF718D3 /* 03-18-管線密集區撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-18-管線密集區撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		5150E8CB4BB058944F4A6942 /* 02-09-電氣機房室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-09-電氣機房室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		51EDB41187FED68026939C20 /* 07-21-屋頂平台緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-21-屋頂平台緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		5231B36967A69C61F94EC9A9 /* 05-04-走廊通道火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-04-走廊通道火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		53DCAACC22DB6E3726802204 /* EquipCalculators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipCalculators.swift; sourceTree = "<group>"; };
+		553CDF1C591451E24F25B782 /* 06-11-地下層避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-11-地下層避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		55E3633E671F949B31841659 /* 05-10-管道間火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-10-管道間火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		5813CF86276B44E1ABBB9766 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		58E62C3B2A31FCCDAEDB068B /* 04-26-化學品儲放泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-26-化學品儲放泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		59DCAB4540248C221CDDDE3E /* 08-10-撒水頭遮蔽設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-10-撒水頭遮蔽設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		5B1C52074013DE583E7FD93E /* 01-23-醫療機構自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-23-醫療機構自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		5B471848B03FF4263A264D96 /* PreviewLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewLockView.swift; sourceTree = "<group>"; };
+		5CEDE4287E61C5B99230B70D /* 08-06-管理權人常見遮蔽缺失檢核.heic */ = {isa = PBXFileReference; path = "08-06-管理權人常見遮蔽缺失檢核.heic"; sourceTree = "<group>"; };
+		5D0100482E26EEB3A695552F /* 02-08-電氣機房第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-08-電氣機房第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		5D90C7BDA8740059283138DD /* 04-20-機械停車泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-20-機械停車泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		5DE09772C640484D18417633 /* 05-16-旅館客房火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-16-旅館客房火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		5E679686B78C772E391AC5F3 /* 02-20-工廠作業第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-20-工廠作業第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		5EE5F2D01BA41993F0E47E04 /* 08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic */ = {isa = PBXFileReference; path = "08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic"; sourceTree = "<group>"; };
+		5F080BEDB049B114AC5C52FC /* 04-03-二氧化碳滅火設備.heic */ = {isa = PBXFileReference; path = "04-03-二氧化碳滅火設備.heic"; sourceTree = "<group>"; };
+		5FBB857D8F1568D1A5558022 /* 07-19-屋頂平台連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-19-屋頂平台連結送水管檢核.heic"; sourceTree = "<group>"; };
+		5FCF65CBC5850019C4D3780F /* 04-18-廚房排油煙區二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-18-廚房排油煙區二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		609CE40933D9BCBF70F2ADC3 /* 07-01-排煙設備與防煙區劃.heic */ = {isa = PBXFileReference; path = "07-01-排煙設備與防煙區劃.heic"; sourceTree = "<group>"; };
+		60A44A994482D33719120026 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		6268B3B69621D59073B4D323 /* 03-10-走廊轉角撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-10-走廊轉角撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		62E6B84A0D6022437D08F01A /* 05-26-學校教室手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-26-學校教室手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		63C22C1E1F75B07D1D9EBD82 /* 03-33-裝修天花撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-33-裝修天花撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		6543ED0C6ECBAE1F714628BB /* 06-01-出口標示燈與避難方向指示燈.heic */ = {isa = PBXFileReference; path = "06-01-出口標示燈與避難方向指示燈.heic"; sourceTree = "<group>"; };
+		6593261155183D6969961780 /* 05-17-旅館客房手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-17-旅館客房手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		67762C0B45361DEBC5DD94BF /* 01-03-地下層與無開口樓層判定.heic */ = {isa = PBXFileReference; path = "01-03-地下層與無開口樓層判定.heic"; sourceTree = "<group>"; };
+		6785BE38E2A2B6E2A6F2B17D /* 04-10-發電機室水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-10-發電機室水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		67B11492CFC690F4F97C4965 /* 06-02-避難器具種類.heic */ = {isa = PBXFileReference; path = "06-02-避難器具種類.heic"; sourceTree = "<group>"; };
+		67F218F9759F0CB1091F426E /* 08-07-設備標示設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-07-設備標示設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		684E493E33913D12C405C6D8 /* 04-30-變電設備二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-30-變電設備二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		687A24A7CFBC802E4785044F /* 01-05-地下層自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-05-地下層自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		68B3F8C05CEAF38412DB57E5 /* 02-30-學校教室室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-30-學校教室室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		68BBFA6F7A5C49BAC95C2D71 /* 03-12-走廊轉角撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-12-走廊轉角撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		68CE0E65FFC27C80DBEA7841 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		691092147971D94398DCC6BF /* 04-24-倉儲空間二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-24-倉儲空間二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		69217833E3DB91C3B659B592 /* 06-20-旅館客房避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-20-旅館客房避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		6A2FFDCDC108A19080F52A55 /* 01-21-旅館客房樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-21-旅館客房樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		6AE3B69F414F22B8A81DEB4B /* 03-36-機房空間撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-36-機房空間撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		6DE46ABFF3E1AAEAD0C195C9 /* FireCommonClausesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireCommonClausesView.swift; sourceTree = "<group>"; };
+		6EFCF763B9A4A2AA1BA2FB09 /* 05-14-電梯昇降路手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-14-電梯昇降路手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		6F12466A8FE435A56F91A8CB /* 03-22-無開口樓層撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-22-無開口樓層撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		702478E1DBD1DFC8FC823160 /* 06-35-工廠空間避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-35-工廠空間避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		703E5A5106D981A4DC30E5A9 /* 02-02-第一種消防栓箱.heic */ = {isa = PBXFileReference; path = "02-02-第一種消防栓箱.heic"; sourceTree = "<group>"; };
+		71E60E5A46E857083447AAFE /* 05-02-手動報警設備.heic */ = {isa = PBXFileReference; path = "05-02-手動報警設備.heic"; sourceTree = "<group>"; };
+		72A6A9DD54D19AC7B0660237 /* 04-34-資料機房水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-34-資料機房水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		72C9F9FB6431503C53721377 /* CommonClausesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonClausesView.swift; sourceTree = "<group>"; };
+		73D419630E2FBEDD4F383B72 /* 07-09-地下層緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-09-地下層緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		74DD63947BD3F2A3E71AA1D4 /* 06-13-無開口樓層出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-13-無開口樓層出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		7611B4F0E361831224AC9A36 /* 03-25-高架儲存撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-25-高架儲存撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		763F3CF77E34066211DE3432 /* 04-05-油類危險區泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-05-油類危險區泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		770B46A233111119ADFD0ADB /* 03-21-地下層撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-21-地下層撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		774CC3EF1FA8947D582CDD1B /* 05-19-醫療機構火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-19-醫療機構火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		77F79994CD29D59D17D1C615 /* IllustrationsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IllustrationsHomeView.swift; sourceTree = "<group>"; };
+		7AA911B789DACF568D987890 /* 03-26-高架儲存撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-26-高架儲存撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		7ABA4AA0F596A9559AE1301B /* 03-06-倉庫貨架撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-06-倉庫貨架撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		7B8B83985C06DDBFB4902046 /* 08-13-消防栓箱遮蔽設備標示錯誤檢核.heic */ = {isa = PBXFileReference; path = "08-13-消防栓箱遮蔽設備標示錯誤檢核.heic"; sourceTree = "<group>"; };
+		7B9C4FE6E115BE209BAD16E8 /* 06-34-工廠空間出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-34-工廠空間出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		7BC52A9F88C81C10CAA4ED66 /* 03-07-停車空間撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-07-停車空間撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		7C778C83E3A68029759707D1 /* TaiwanBuildingCode.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TaiwanBuildingCode.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CBECFA182CFC079003564FF /* 07-02-連結送水管.heic */ = {isa = PBXFileReference; path = "07-02-連結送水管.heic"; sourceTree = "<group>"; };
+		7CE5BF9FAA40D5CBB78F682F /* 02-15-放映室室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-15-放映室室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		7E31C5F296DA26670EC72583 /* 04-16-廚房排油煙區水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-16-廚房排油煙區水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		7E7BDC7193821423BCBFD036 /* 08-11-撒水頭遮蔽檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-11-撒水頭遮蔽檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		800EE2A0C9AEB56807412AFB /* 01-18-百貨商場樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-18-百貨商場樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		82786D9463BD87655BE2F571 /* 03-38-百貨商場撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-38-百貨商場撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		850B7063816D6E096DFFF90A /* 04-12-發電機室二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-12-發電機室二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		8559DCCC411FEDE374003576 /* ResourceJPEG.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceJPEG.swift; sourceTree = "<group>"; };
+		87E256DCE14720CDC81C5082 /* 05-28-停車空間火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-28-停車空間火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		88D8AA7EE0DD0535E58847BF /* 06-29-百貨商場避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-29-百貨商場避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		89158ED33D6731AF95711EAE /* 01-06-地下層樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-06-地下層樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		8943C24EE9C252CA3728F211 /* .fuse_hidden000000260000000e */ = {isa = PBXFileReference; path = .fuse_hidden000000260000000e; sourceTree = "<group>"; };
+		89F022ACF4A605C68B8559A3 /* 07-16-消防車動線連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-16-消防車動線連結送水管檢核.heic"; sourceTree = "<group>"; };
+		8AC9C43C4EBCA3B5B85CCB71 /* 05-21-醫療機構緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-21-醫療機構緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		8C26FBE635B739E97A256524 /* 01-17-百貨商場自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-17-百貨商場自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		8C87FB4C23FF74689C220B0C /* 07-25-防煙區劃連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-25-防煙區劃連結送水管檢核.heic"; sourceTree = "<group>"; };
+		8D2FCF992F1B835A6960421B /* 04-08-電氣機房泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-08-電氣機房泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		8D6EFFE392E533511D6B2BD4 /* 04-31-通信機房水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-31-通信機房水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		8E5E0979489A1139F766934D /* 06-24-醫療機構緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-24-醫療機構緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		8F1C85C251B96AE2B9DE93BA /* articles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = articles.json; sourceTree = "<group>"; };
+		8F1E02FF488D39176D3F1E08 /* IsoHouseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IsoHouseView.swift; sourceTree = "<group>"; };
+		8FA66F276A9BDB63A6E4C031 /* 08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic */ = {isa = PBXFileReference; path = "08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic"; sourceTree = "<group>"; };
+		902961F721F0814664555FBE /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		9070CFBB0D98B20965B8A798 /* 02-27-停車空間室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-27-停車空間室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		90CB33547A9810DBF643B340 /* 03-32-裝修天花撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-32-裝修天花撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		91E9619F6D6A83BF49841B2B /* FullTextHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullTextHomeView.swift; sourceTree = "<group>"; };
+		924EB04B4FA1F39368118500 /* 08-17-出口燈遮蔽檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-17-出口燈遮蔽檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		9340EC1C3A3341F561C5B8AE /* 02-16-商場賣場滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-16-商場賣場滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		93F4C904BFE6DC859770E8C4 /* .fuse_hidden0000001d0000000b */ = {isa = PBXFileReference; path = .fuse_hidden0000001d0000000b; sourceTree = "<group>"; };
+		9453752E0B59D90A6CE74E19 /* 03-27-高架儲存撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-27-高架儲存撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		95209261F2E0AE788D4C50BA /* 03-24-無開口樓層撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-24-無開口樓層撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		962F1483C7AB705E8C569AE0 /* 06-23-醫療機構避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-23-醫療機構避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		969CFE23A6CEE8BCCFFD61A3 /* 03-14-辦公室天花撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-14-辦公室天花撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		96E9B13198B57209F6AAAE2A /* 01-19-旅館客房室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-19-旅館客房室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		97D0FC3AF98915138D222010 /* 06-04-走廊轉角出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-04-走廊轉角出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		9AC57898D84BE20E063395B0 /* CalculatorComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorComponents.swift; sourceTree = "<group>"; };
+		9AEC0D3FF093DF6AB789892B /* 02-26-停車空間第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-26-停車空間第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		9C99160B45D94670D56A9604 /* 02-35-旅館樓層第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-35-旅館樓層第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		9CACF230DF07FFD3C0EA7303 /* 04-06-油類危險區二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-06-油類危險區二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		9CCA5369C5E0C75BB72EC759 /* 05-30-停車空間緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-30-停車空間緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		9DD75A4D7984267FF7A1B359 /* 02-11-廚房火源第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-11-廚房火源第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		9DD9C267A81C4A7D0DC06DBF /* 01-07-無開口樓層室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-07-無開口樓層室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		9E512EACE55579E4CC5BDC90 /* 01-26-學校教室自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-26-學校教室自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		9F97E1EF74D1D3A6D6493384 /* 02-12-廚房火源室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-12-廚房火源室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		A1CFDCFCCD12B36DD362BCCA /* 03-37-百貨商場撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-37-百貨商場撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		A22D648C2F1CC256CC50B53A /* .fuse_hidden000000230000000d */ = {isa = PBXFileReference; path = .fuse_hidden000000230000000d; sourceTree = "<group>"; };
+		A3DD4D2782213DA2B01AE840 /* 07-17-消防車動線排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-17-消防車動線排煙設備檢核.heic"; sourceTree = "<group>"; };
+		A53ACC0BF0DBCB3903C81D1F /* IsoIconsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IsoIconsView.swift; sourceTree = "<group>"; };
+		A55DBE5B2E88511A82FBC64A /* 05-01-火警自動警報設備.heic */ = {isa = PBXFileReference; path = "05-01-火警自動警報設備.heic"; sourceTree = "<group>"; };
+		A71B867202C2F48EC6D1B649 /* CalculatorContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorContainer.swift; sourceTree = "<group>"; };
+		A89679D4F32F7B4DBE0D1015 /* 03-16-管線密集區撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-16-管線密集區撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		A8FE1C1D3BBCF8231655EB10 /* 04-32-通信機房泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-32-通信機房泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		A95DF1B11A2527993ED4026C /* 04-04-油類危險區水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-04-油類危險區水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		AA0FF00E4693E1409F832B39 /* 04-22-倉儲空間水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-22-倉儲空間水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		AA1683DABD5ED5EFCA3D97A3 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		AAC691AFEBFBC7D387FA9853 /* 03-11-走廊轉角撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-11-走廊轉角撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		AEC4BA12EC840356E0296BDE /* 08-18-出口燈遮蔽常見遮蔽缺失檢核.heic */ = {isa = PBXFileReference; path = "08-18-出口燈遮蔽常見遮蔽缺失檢核.heic"; sourceTree = "<group>"; };
+		AFF5B56B89B77B56515736F9 /* 07-11-特別安全梯排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-11-特別安全梯排煙設備檢核.heic"; sourceTree = "<group>"; };
+		B06C41D2C41471C1361D2AA3 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		B125AC6E72B1009B519BCF4B /* 08-14-消防栓箱遮蔽檢修申報流程檢核.heic */ = {isa = PBXFileReference; path = "08-14-消防栓箱遮蔽檢修申報流程檢核.heic"; sourceTree = "<group>"; };
+		B1292921EC658D37CCE43031 /* 03-23-無開口樓層撒水設備送水口檢核.heic */ = {isa = PBXFileReference; path = "03-23-無開口樓層撒水設備送水口檢核.heic"; sourceTree = "<group>"; };
+		B195B1126F35093210D24105 /* .fuse_hidden000000210000000c */ = {isa = PBXFileReference; path = .fuse_hidden000000210000000c; sourceTree = "<group>"; };
+		B21AE82183AD231F279031DC /* 06-12-地下層緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-12-地下層緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		B22A2C175A89A8AEB6949C87 /* CalculatorsHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorsHomeView.swift; sourceTree = "<group>"; };
+		B3038ED8589B882B9BDBB30A /* 06-31-集合住宅出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-31-集合住宅出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		B39BE84CD9C82808246E9AE8 /* .fuse_hidden0000001300000007 */ = {isa = PBXFileReference; path = .fuse_hidden0000001300000007; sourceTree = "<group>"; };
+		B452AC59E3D5DE0409EA28DA /* StructCalculators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StructCalculators.swift; sourceTree = "<group>"; };
+		B4E9DF4F97CBECB5C2A6B5DF /* 02-10-廚房火源滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-10-廚房火源滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		B525E67259841E61B371FA80 /* 04-21-機械停車二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-21-機械停車二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		B574A38C66C3DF9156F8EBDD /* 01-12-高層建築樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-12-高層建築樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		B66F91925557415A866ECFC5 /* 06-09-樓梯坡道緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-09-樓梯坡道緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		B81028485822061BCEA33A57 /* 06-05-走廊轉角避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-05-走廊轉角避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		B8A7237C58AD65F03E27CA18 /* 03-13-辦公室天花撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-13-辦公室天花撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		B9C0353BB4C6A3B9EF8D457F /* 07-14-緊急昇降機間排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-14-緊急昇降機間排煙設備檢核.heic"; sourceTree = "<group>"; };
+		BB70909DE45E7696CDFB8FAE /* 01-02-自動撒水設備.heic */ = {isa = PBXFileReference; path = "01-02-自動撒水設備.heic"; sourceTree = "<group>"; };
+		BC72E91755B9071E5950A439 /* DesignCalculators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignCalculators.swift; sourceTree = "<group>"; };
+		BEC02B950FF26213E0543FEF /* 01-30-室內停車場樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-30-室內停車場樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		BF494E88F31C776609F2FF6D /* 06-28-百貨商場出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-28-百貨商場出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		C124273F789B964BA3269A59 /* 02-01-滅火器設置場所.heic */ = {isa = PBXFileReference; path = "02-01-滅火器設置場所.heic"; sourceTree = "<group>"; };
+		C1AB9FE10D45E7DB10B4D9AC /* 04-14-鍋爐房泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-14-鍋爐房泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		C1F0E6F4688D7A1418E76DC5 /* 05-25-學校教室火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-25-學校教室火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		C3450999E41879F2E5A8F716 /* 05-08-樓梯間手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-08-樓梯間手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		C43CB39151233E0285DABFAA /* 06-25-學校教室出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-25-學校教室出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		C45AEE7B470976BED0BC7544 /* 08-02-檢修申報流程.heic */ = {isa = PBXFileReference; path = "08-02-檢修申報流程.heic"; sourceTree = "<group>"; };
+		C51E3A5948508F71B93FB757 /* 06-26-學校教室避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-26-學校教室避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		C724910879E1E63B41814BB2 /* ArticleStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleStore.swift; sourceTree = "<group>"; };
+		C7FABA6C5488AF47AD2E426E /* 05-13-電梯昇降路火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-13-電梯昇降路火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		C97C1CC492F576CEBE6B5F04 /* 04-07-電氣機房水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-07-電氣機房水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		CA0D597D8CC273DD6ABCDC54 /* 07-24-機械排煙區緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-24-機械排煙區緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		CA22FB2461D27D7AA3EFAAA7 /* 06-07-樓梯坡道出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-07-樓梯坡道出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		CB288DBD9AAD24C59E357FD0 /* 08-01-設備標示錯誤.heic */ = {isa = PBXFileReference; path = "08-01-設備標示錯誤.heic"; sourceTree = "<group>"; };
+		CC8FF1913BC51E2D48587D57 /* 05-06-走廊通道緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-06-走廊通道緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		CD778FC77B1FA6E92B8C057B /* 03-15-辦公室天花撒水設備水源檢核.heic */ = {isa = PBXFileReference; path = "03-15-辦公室天花撒水設備水源檢核.heic"; sourceTree = "<group>"; };
+		CEA96774132DDA9CD19A7C21 /* 03-02-撒水設備送水口.heic */ = {isa = PBXFileReference; path = "03-02-撒水設備送水口.heic"; sourceTree = "<group>"; };
+		D2C547DE3340835F7348567C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D7383A6BB7E028BCF308E1C0 /* 06-32-集合住宅避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-32-集合住宅避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		D74F09CB069F5A5A89788E40 /* 05-03-緊急廣播設備.heic */ = {isa = PBXFileReference; path = "05-03-緊急廣播設備.heic"; sourceTree = "<group>"; };
+		D7DFAE2AB5F43BBEBFC0FC66 /* 06-03-緊急照明設備.heic */ = {isa = PBXFileReference; path = "06-03-緊急照明設備.heic"; sourceTree = "<group>"; };
+		D817C67C93F8E26214FF8311 /* 03-40-餐飲區撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-40-餐飲區撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		D84B29D26B6787EB89AD2C67 /* 05-23-百貨商場手動報警設備檢核.heic */ = {isa = PBXFileReference; path = "05-23-百貨商場手動報警設備檢核.heic"; sourceTree = "<group>"; };
+		D8860499A5EAFC3625DDDEC0 /* 06-17-觀眾席避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-17-觀眾席避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		DBFC26E8018E0513E37FDB9A /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calculator.swift; sourceTree = "<group>"; };
+		DE768AF1A196267F667841B7 /* 02-18-商場賣場室外消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "02-18-商場賣場室外消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		DF41F51F7593C7B210DC6620 /* 01-29-室內停車場自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-29-室內停車場自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		DFA160BED7AF7D3220810996 /* 07-12-特別安全梯緊急電源插座檢核.heic */ = {isa = PBXFileReference; path = "07-12-特別安全梯緊急電源插座檢核.heic"; sourceTree = "<group>"; };
+		DFC258275923FF512659D1BC /* 02-25-停車空間滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-25-停車空間滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		E14AD869B794B44E28D99178 /* Configuration.storekit */ = {isa = PBXFileReference; path = Configuration.storekit; sourceTree = "<group>"; };
+		E194ECBA5C8584A86C111A2C /* 02-07-電氣機房滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-07-電氣機房滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		E31ADAFEE969C033B8C29DDC /* 03-28-挑空空間撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-28-挑空空間撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		E3FC2A8AB68C323D942D0ACA /* 04-15-鍋爐房二氧化碳滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-15-鍋爐房二氧化碳滅火設備檢核.heic"; sourceTree = "<group>"; };
+		E43988582096B7064D869894 /* 04-35-資料機房泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-35-資料機房泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		E52DA3BB08E2332AFCEBB7A8 /* 01-04-地下層室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-04-地下層室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		E5CDB592540A499E5202B283 /* 05-24-百貨商場緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-24-百貨商場緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		E687E3AF7D05B8F6CD630B0F /* 06-06-走廊轉角緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-06-走廊轉角緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		E734122DB673C3089A63FFBD /* 01-13-複合用途室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-13-複合用途室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		E80BCCDE83971E994C43260D /* 02-17-商場賣場第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-17-商場賣場第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		E942CF9C6181C54056044018 /* 04-25-化學品儲放水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-25-化學品儲放水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		E951BF8A9B7DF18AB413A872 /* 02-22-倉庫空間滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-22-倉庫空間滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		EA8D282ED57D1E7B069999C6 /* 08-09-設備標示常見遮蔽缺失檢核.heic */ = {isa = PBXFileReference; path = "08-09-設備標示常見遮蔽缺失檢核.heic"; sourceTree = "<group>"; };
+		EB3A16992F9D20B0149F1C08 /* 06-27-學校教室緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-27-學校教室緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		ED6D1914F2DF940AD2FAFEE5 /* 02-28-學校教室滅火器配置檢核.heic */ = {isa = PBXFileReference; path = "02-28-學校教室滅火器配置檢核.heic"; sourceTree = "<group>"; };
+		EE1B2479CD98A5D84BDC5651 /* 05-27-學校教室緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-27-學校教室緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		EEA7E99CA066BB25F79ECBDF /* 07-03-緊急電源插座.heic */ = {isa = PBXFileReference; path = "07-03-緊急電源插座.heic"; sourceTree = "<group>"; };
+		EEADCE0ECE6675F63A284A83 /* 07-10-特別安全梯連結送水管檢核.heic */ = {isa = PBXFileReference; path = "07-10-特別安全梯連結送水管檢核.heic"; sourceTree = "<group>"; };
+		EEB935311092BFB98830ADA1 /* FireDecisionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FireDecisionView.swift; sourceTree = "<group>"; };
+		EF908567772C26DAB60DAB35 /* 04-17-廚房排油煙區泡沫滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-17-廚房排油煙區泡沫滅火設備檢核.heic"; sourceTree = "<group>"; };
+		EFAB252F057A80EA4BE4B2F3 /* 03-01-撒水頭淨空與障礙物.heic */ = {isa = PBXFileReference; path = "03-01-撒水頭淨空與障礙物.heic"; sourceTree = "<group>"; };
+		F16F91F7F006EB34B0F7E796 /* 05-09-樓梯間緊急廣播設備檢核.heic */ = {isa = PBXFileReference; path = "05-09-樓梯間緊急廣播設備檢核.heic"; sourceTree = "<group>"; };
+		F1802A71D1A6D754A7903E12 /* 06-08-樓梯坡道避難方向指示燈檢核.heic */ = {isa = PBXFileReference; path = "06-08-樓梯坡道避難方向指示燈檢核.heic"; sourceTree = "<group>"; };
+		F1E337B56719898014058B86 /* 05-22-百貨商場火警自動警報設備檢核.heic */ = {isa = PBXFileReference; path = "05-22-百貨商場火警自動警報設備檢核.heic"; sourceTree = "<group>"; };
+		F20D0DE024F55C58CCDEF3CB /* 01-14-複合用途自動撒水設備檢核.heic */ = {isa = PBXFileReference; path = "01-14-複合用途自動撒水設備檢核.heic"; sourceTree = "<group>"; };
+		F27CDBAE171ED2EDF5B1E636 /* 04-13-鍋爐房水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-13-鍋爐房水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+		F3536638B11B8F9F1A009CD4 /* 06-19-旅館客房出口標示燈檢核.heic */ = {isa = PBXFileReference; path = "06-19-旅館客房出口標示燈檢核.heic"; sourceTree = "<group>"; };
+		F5070F3D6F9871300523D1DA /* 02-29-學校教室第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-29-學校教室第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		F53435E790F4FCBAA4E8532D /* 03-19-地下層撒水頭淨空檢核.heic */ = {isa = PBXFileReference; path = "03-19-地下層撒水頭淨空檢核.heic"; sourceTree = "<group>"; };
+		F707B88F18F4BADF7B173CEF /* 04-01-水霧滅火設備.heic */ = {isa = PBXFileReference; path = "04-01-水霧滅火設備.heic"; sourceTree = "<group>"; };
+		FA389C47A003072B7D59C379 /* 07-08-地下層排煙設備檢核.heic */ = {isa = PBXFileReference; path = "07-08-地下層排煙設備檢核.heic"; sourceTree = "<group>"; };
+		FABC0ECE19B31EC7585ECAED /* .fuse_hidden0000001500000008 */ = {isa = PBXFileReference; path = .fuse_hidden0000001500000008; sourceTree = "<group>"; };
+		FBDE5BC29778F086DA685BB9 /* 01-09-無開口樓層樓層與面積設置判定檢核.heic */ = {isa = PBXFileReference; path = "01-09-無開口樓層樓層與面積設置判定檢核.heic"; sourceTree = "<group>"; };
+		FCB8F03B40A1B6FAA6742E12 /* 02-32-辦公室第一種消防栓箱檢核.heic */ = {isa = PBXFileReference; path = "02-32-辦公室第一種消防栓箱檢核.heic"; sourceTree = "<group>"; };
+		FDBDFF10F1493F396FAA1794 /* 06-15-無開口樓層緊急照明設備檢核.heic */ = {isa = PBXFileReference; path = "06-15-無開口樓層緊急照明設備檢核.heic"; sourceTree = "<group>"; };
+		FEA31D62615256FAF191B7C4 /* 01-10-高層建築室內消防栓設備檢核.heic */ = {isa = PBXFileReference; path = "01-10-高層建築室內消防栓設備檢核.heic"; sourceTree = "<group>"; };
+		FF762D7C1C7F353D08EF3854 /* 04-19-機械停車水霧滅火設備檢核.heic */ = {isa = PBXFileReference; path = "04-19-機械停車水霧滅火設備檢核.heic"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		011EC46DAD6440C568194385 /* Tab2_FullText */ = {
+			isa = PBXGroup;
+			children = (
+				91E9619F6D6A83BF49841B2B /* FullTextHomeView.swift */,
+				AA1683DABD5ED5EFCA3D97A3 /* SearchView.swift */,
+			);
+			path = Tab2_FullText;
+			sourceTree = "<group>";
+		};
+		81C85964F5E675F5E1670488 = {
+			isa = PBXGroup;
+			children = (
+				9A932EA2016C9CD2929F547C /* TaiwanBuildingCode */,
+				F63F58D9D53E062E7DB0159C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8833EF192147DE892124DBAE /* Tab4_Calculators */ = {
+			isa = PBXGroup;
+			children = (
+				A71B867202C2F48EC6D1B649 /* CalculatorContainer.swift */,
+				B22A2C175A89A8AEB6949C87 /* CalculatorsHomeView.swift */,
+				EEB935311092BFB98830ADA1 /* FireDecisionView.swift */,
+				2E634659F523D71EDED48E5B /* ProfessionalToolsView.swift */,
+				C71872019363F4F2322E043E /* Calculators */,
+			);
+			path = Tab4_Calculators;
+			sourceTree = "<group>";
+		};
+		9A932EA2016C9CD2929F547C /* TaiwanBuildingCode */ = {
+			isa = PBXGroup;
+			children = (
+				FA8E820351B279CD71F20DAE /* App */,
+				B3D702A7968D8950A8A6118E /* Models */,
+				EB79EC9917AE896241616AA5 /* Resources */,
+				C87DA50F3787A4DCE441F081 /* Services */,
+				F51CDA8A4398DCA87297C6A9 /* Views */,
+			);
+			path = TaiwanBuildingCode;
+			sourceTree = "<group>";
+		};
+		A0E95C098685D432F6CA361E /* Tab5_Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4EB53D2389A432E397B4BF82 /* RegulatoryResourcesView.swift */,
+			);
+			path = Tab5_Resources;
+			sourceTree = "<group>";
+		};
+		B23513BAB95189721D5D4E79 /* Tab1_Illustrations */ = {
+			isa = PBXGroup;
+			children = (
+				2B58622B0BC3AA8A4A59E079 /* ArticleDetailView.swift */,
+				77F79994CD29D59D17D1C615 /* IllustrationsHomeView.swift */,
+			);
+			path = Tab1_Illustrations;
+			sourceTree = "<group>";
+		};
+		B3D702A7968D8950A8A6118E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				93F4C904BFE6DC859770E8C4 /* .fuse_hidden0000001d0000000b */,
+				173A19AF22C6CC974247850D /* ArticleData.swift */,
+				DBFC26E8018E0513E37FDB9A /* Calculator.swift */,
+				0CE63B668B60543AEFC0C0ED /* ProfessionalTool.swift */,
+				1ADB3DAD6F9447E8CBF2C5B8 /* RegulatoryResource.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C71872019363F4F2322E043E /* Calculators */ = {
+			isa = PBXGroup;
+			children = (
+				49D64A804E613A8C2D8CEA6F /* BCRCalculatorView.swift */,
+				9AC57898D84BE20E063395B0 /* CalculatorComponents.swift */,
+				BC72E91755B9071E5950A439 /* DesignCalculators.swift */,
+				53DCAACC22DB6E3726802204 /* EquipCalculators.swift */,
+				467F7A3E4FEEACACB84483D8 /* FARCalculatorView.swift */,
+				359DB3C3A65F7A4214DF2835 /* FireCalculators.swift */,
+				49A1AF2CFE71995964F5E37B /* FloorAreaCalculatorView.swift */,
+				B452AC59E3D5DE0409EA28DA /* StructCalculators.swift */,
+			);
+			path = Calculators;
+			sourceTree = "<group>";
+		};
+		C87DA50F3787A4DCE441F081 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8943C24EE9C252CA3728F211 /* .fuse_hidden000000260000000e */,
+				C724910879E1E63B41814BB2 /* ArticleStore.swift */,
+				3CF26C98CA70FBC34BFB8BC1 /* BookmarkStore.swift */,
+				3D6917A22EAE608E70DF15D3 /* IAPManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CD7645C0243612D291A9E62D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B195B1126F35093210D24105 /* .fuse_hidden000000210000000c */,
+				A22D648C2F1CC256CC50B53A /* .fuse_hidden000000230000000d */,
+				8F1E02FF488D39176D3F1E08 /* IsoHouseView.swift */,
+				A53ACC0BF0DBCB3903C81D1F /* IsoIconsView.swift */,
+				68CE0E65FFC27C80DBEA7841 /* OnboardingView.swift */,
+				0888C990F668E586484B994F /* PaywallView.swift */,
+				5B471848B03FF4263A264D96 /* PreviewLockView.swift */,
+				8559DCCC411FEDE374003576 /* ResourceJPEG.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D8A681B43B1901587D50B2BA /* data */ = {
+			isa = PBXGroup;
+			children = (
+				8F1C85C251B96AE2B9DE93BA /* articles.json */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		EB771794FD12702CC502BDBE /* images */ = {
+			isa = PBXGroup;
+			children = (
+				2A2FD66345EEEA813E774225 /* 01-01-室內消防栓設備.heic */,
+				BB70909DE45E7696CDFB8FAE /* 01-02-自動撒水設備.heic */,
+				67762C0B45361DEBC5DD94BF /* 01-03-地下層與無開口樓層判定.heic */,
+				E52DA3BB08E2332AFCEBB7A8 /* 01-04-地下層室內消防栓設備檢核.heic */,
+				687A24A7CFBC802E4785044F /* 01-05-地下層自動撒水設備檢核.heic */,
+				89158ED33D6731AF95711EAE /* 01-06-地下層樓層與面積設置判定檢核.heic */,
+				9DD9C267A81C4A7D0DC06DBF /* 01-07-無開口樓層室內消防栓設備檢核.heic */,
+				4B91C272EC487B2CC49B6F07 /* 01-08-無開口樓層自動撒水設備檢核.heic */,
+				FBDE5BC29778F086DA685BB9 /* 01-09-無開口樓層樓層與面積設置判定檢核.heic */,
+				FEA31D62615256FAF191B7C4 /* 01-10-高層建築室內消防栓設備檢核.heic */,
+				134207F158C569F51071B2EE /* 01-11-高層建築自動撒水設備檢核.heic */,
+				B574A38C66C3DF9156F8EBDD /* 01-12-高層建築樓層與面積設置判定檢核.heic */,
+				E734122DB673C3089A63FFBD /* 01-13-複合用途室內消防栓設備檢核.heic */,
+				F20D0DE024F55C58CCDEF3CB /* 01-14-複合用途自動撒水設備檢核.heic */,
+				306F473A35A2A5D96419D7A3 /* 01-15-複合用途樓層與面積設置判定檢核.heic */,
+				25D34AE41162E7E74F5130B8 /* 01-16-百貨商場室內消防栓設備檢核.heic */,
+				8C26FBE635B739E97A256524 /* 01-17-百貨商場自動撒水設備檢核.heic */,
+				800EE2A0C9AEB56807412AFB /* 01-18-百貨商場樓層與面積設置判定檢核.heic */,
+				96E9B13198B57209F6AAAE2A /* 01-19-旅館客房室內消防栓設備檢核.heic */,
+				47ADECE37B119A71A97CE1AB /* 01-20-旅館客房自動撒水設備檢核.heic */,
+				6A2FFDCDC108A19080F52A55 /* 01-21-旅館客房樓層與面積設置判定檢核.heic */,
+				0A5D00BA656DE276ADBABB5F /* 01-22-醫療機構室內消防栓設備檢核.heic */,
+				5B1C52074013DE583E7FD93E /* 01-23-醫療機構自動撒水設備檢核.heic */,
+				06BB440B3E2025F6E2507699 /* 01-24-醫療機構樓層與面積設置判定檢核.heic */,
+				3CDE4D32706364DD459474E0 /* 01-25-學校教室室內消防栓設備檢核.heic */,
+				9E512EACE55579E4CC5BDC90 /* 01-26-學校教室自動撒水設備檢核.heic */,
+				0E07C006AF9B799758BFFFB4 /* 01-27-學校教室樓層與面積設置判定檢核.heic */,
+				14DB0201D2FFA581E3757AD1 /* 01-28-室內停車場室內消防栓設備檢核.heic */,
+				DF41F51F7593C7B210DC6620 /* 01-29-室內停車場自動撒水設備檢核.heic */,
+				BEC02B950FF26213E0543FEF /* 01-30-室內停車場樓層與面積設置判定檢核.heic */,
+				C124273F789B964BA3269A59 /* 02-01-滅火器設置場所.heic */,
+				703E5A5106D981A4DC30E5A9 /* 02-02-第一種消防栓箱.heic */,
+				3C53038058A0FB3BCFD27B6B /* 02-03-第二種消防栓箱.heic */,
+				3CFFAB4DBD0E22D093AC2D3C /* 02-04-地下層滅火器配置檢核.heic */,
+				1B88ED2FFD5CEF753EBB2A6A /* 02-05-地下層第一種消防栓箱檢核.heic */,
+				28299D8B628EB608BE98F9BC /* 02-06-地下層室外消防栓設備檢核.heic */,
+				E194ECBA5C8584A86C111A2C /* 02-07-電氣機房滅火器配置檢核.heic */,
+				5D0100482E26EEB3A695552F /* 02-08-電氣機房第一種消防栓箱檢核.heic */,
+				5150E8CB4BB058944F4A6942 /* 02-09-電氣機房室外消防栓設備檢核.heic */,
+				B4E9DF4F97CBECB5C2A6B5DF /* 02-10-廚房火源滅火器配置檢核.heic */,
+				9DD75A4D7984267FF7A1B359 /* 02-11-廚房火源第一種消防栓箱檢核.heic */,
+				9F97E1EF74D1D3A6D6493384 /* 02-12-廚房火源室外消防栓設備檢核.heic */,
+				3ED635EEAA8D8D786CCBEE3A /* 02-13-放映室滅火器配置檢核.heic */,
+				0C6D0BAB567D3501E90C4EDA /* 02-14-放映室第一種消防栓箱檢核.heic */,
+				7CE5BF9FAA40D5CBB78F682F /* 02-15-放映室室外消防栓設備檢核.heic */,
+				9340EC1C3A3341F561C5B8AE /* 02-16-商場賣場滅火器配置檢核.heic */,
+				E80BCCDE83971E994C43260D /* 02-17-商場賣場第一種消防栓箱檢核.heic */,
+				DE768AF1A196267F667841B7 /* 02-18-商場賣場室外消防栓設備檢核.heic */,
+				3D6F9875E2C8D11742CF1E61 /* 02-19-工廠作業滅火器配置檢核.heic */,
+				5E679686B78C772E391AC5F3 /* 02-20-工廠作業第一種消防栓箱檢核.heic */,
+				4F9F1439970FFE384EE1F533 /* 02-21-工廠作業室外消防栓設備檢核.heic */,
+				E951BF8A9B7DF18AB413A872 /* 02-22-倉庫空間滅火器配置檢核.heic */,
+				286A968BADB774381CAFC1F3 /* 02-23-倉庫空間第一種消防栓箱檢核.heic */,
+				3286C163860E0FEBD06D5E19 /* 02-24-倉庫空間室外消防栓設備檢核.heic */,
+				DFC258275923FF512659D1BC /* 02-25-停車空間滅火器配置檢核.heic */,
+				9AEC0D3FF093DF6AB789892B /* 02-26-停車空間第一種消防栓箱檢核.heic */,
+				9070CFBB0D98B20965B8A798 /* 02-27-停車空間室外消防栓設備檢核.heic */,
+				ED6D1914F2DF940AD2FAFEE5 /* 02-28-學校教室滅火器配置檢核.heic */,
+				F5070F3D6F9871300523D1DA /* 02-29-學校教室第一種消防栓箱檢核.heic */,
+				68B3F8C05CEAF38412DB57E5 /* 02-30-學校教室室外消防栓設備檢核.heic */,
+				062BFB1AFB6BE25AC2A23B05 /* 02-31-辦公室滅火器配置檢核.heic */,
+				FCB8F03B40A1B6FAA6742E12 /* 02-32-辦公室第一種消防栓箱檢核.heic */,
+				3D8F7BF0F7B9BB5792675065 /* 02-33-辦公室室外消防栓設備檢核.heic */,
+				1E2A86BA0A8BD0FE14226A5B /* 02-34-旅館樓層滅火器配置檢核.heic */,
+				9C99160B45D94670D56A9604 /* 02-35-旅館樓層第一種消防栓箱檢核.heic */,
+				EFAB252F057A80EA4BE4B2F3 /* 03-01-撒水頭淨空與障礙物.heic */,
+				CEA96774132DDA9CD19A7C21 /* 03-02-撒水設備送水口.heic */,
+				1FC13CBB9212AA7F0B13A620 /* 03-03-撒水設備水源.heic */,
+				0D228AE20056E9862D93AE09 /* 03-04-流水檢知裝置.heic */,
+				4CD8BE2BBF3858A931BDA78C /* 03-05-倉庫貨架撒水設備送水口檢核.heic */,
+				7ABA4AA0F596A9559AE1301B /* 03-06-倉庫貨架撒水設備水源檢核.heic */,
+				7BC52A9F88C81C10CAA4ED66 /* 03-07-停車空間撒水頭淨空檢核.heic */,
+				2A181876F1286CFA6B18DC39 /* 03-08-停車空間撒水設備送水口檢核.heic */,
+				1A14D1EDC9A47EFA6860FEFA /* 03-09-停車空間撒水設備水源檢核.heic */,
+				6268B3B69621D59073B4D323 /* 03-10-走廊轉角撒水頭淨空檢核.heic */,
+				AAC691AFEBFBC7D387FA9853 /* 03-11-走廊轉角撒水設備送水口檢核.heic */,
+				68BBFA6F7A5C49BAC95C2D71 /* 03-12-走廊轉角撒水設備水源檢核.heic */,
+				B8A7237C58AD65F03E27CA18 /* 03-13-辦公室天花撒水頭淨空檢核.heic */,
+				969CFE23A6CEE8BCCFFD61A3 /* 03-14-辦公室天花撒水設備送水口檢核.heic */,
+				CD778FC77B1FA6E92B8C057B /* 03-15-辦公室天花撒水設備水源檢核.heic */,
+				A89679D4F32F7B4DBE0D1015 /* 03-16-管線密集區撒水頭淨空檢核.heic */,
+				28026D96AFA8E2AB68A37B8F /* 03-17-管線密集區撒水設備送水口檢核.heic */,
+				503E3CF7B731B07BFDF718D3 /* 03-18-管線密集區撒水設備水源檢核.heic */,
+				F53435E790F4FCBAA4E8532D /* 03-19-地下層撒水頭淨空檢核.heic */,
+				4334E1960A7568690AFCD5C6 /* 03-20-地下層撒水設備送水口檢核.heic */,
+				770B46A233111119ADFD0ADB /* 03-21-地下層撒水設備水源檢核.heic */,
+				6F12466A8FE435A56F91A8CB /* 03-22-無開口樓層撒水頭淨空檢核.heic */,
+				B1292921EC658D37CCE43031 /* 03-23-無開口樓層撒水設備送水口檢核.heic */,
+				95209261F2E0AE788D4C50BA /* 03-24-無開口樓層撒水設備水源檢核.heic */,
+				7611B4F0E361831224AC9A36 /* 03-25-高架儲存撒水頭淨空檢核.heic */,
+				7AA911B789DACF568D987890 /* 03-26-高架儲存撒水設備送水口檢核.heic */,
+				9453752E0B59D90A6CE74E19 /* 03-27-高架儲存撒水設備水源檢核.heic */,
+				E31ADAFEE969C033B8C29DDC /* 03-28-挑空空間撒水頭淨空檢核.heic */,
+				163189A0CF4E3F8A68D54535 /* 03-29-挑空空間撒水設備送水口檢核.heic */,
+				43BE24A08677E6058E51C548 /* 03-30-挑空空間撒水設備水源檢核.heic */,
+				1A94F8308108CDB6A2C15775 /* 03-31-裝修天花撒水頭淨空檢核.heic */,
+				90CB33547A9810DBF643B340 /* 03-32-裝修天花撒水設備送水口檢核.heic */,
+				63C22C1E1F75B07D1D9EBD82 /* 03-33-裝修天花撒水設備水源檢核.heic */,
+				32040B70C4768BECB8BFA245 /* 03-34-機房空間撒水頭淨空檢核.heic */,
+				203FC9E563A1853F553C9C2F /* 03-35-機房空間撒水設備送水口檢核.heic */,
+				6AE3B69F414F22B8A81DEB4B /* 03-36-機房空間撒水設備水源檢核.heic */,
+				A1CFDCFCCD12B36DD362BCCA /* 03-37-百貨商場撒水頭淨空檢核.heic */,
+				82786D9463BD87655BE2F571 /* 03-38-百貨商場撒水設備送水口檢核.heic */,
+				10ED9F3E6F62853E85F6B9CE /* 03-39-百貨商場撒水設備水源檢核.heic */,
+				D817C67C93F8E26214FF8311 /* 03-40-餐飲區撒水頭淨空檢核.heic */,
+				F707B88F18F4BADF7B173CEF /* 04-01-水霧滅火設備.heic */,
+				348A918798B1D51DE77A0B77 /* 04-02-泡沫滅火設備.heic */,
+				5F080BEDB049B114AC5C52FC /* 04-03-二氧化碳滅火設備.heic */,
+				A95DF1B11A2527993ED4026C /* 04-04-油類危險區水霧滅火設備檢核.heic */,
+				763F3CF77E34066211DE3432 /* 04-05-油類危險區泡沫滅火設備檢核.heic */,
+				9CACF230DF07FFD3C0EA7303 /* 04-06-油類危險區二氧化碳滅火設備檢核.heic */,
+				C97C1CC492F576CEBE6B5F04 /* 04-07-電氣機房水霧滅火設備檢核.heic */,
+				8D2FCF992F1B835A6960421B /* 04-08-電氣機房泡沫滅火設備檢核.heic */,
+				3B2092634F401A9E2BC534FF /* 04-09-電氣機房二氧化碳滅火設備檢核.heic */,
+				6785BE38E2A2B6E2A6F2B17D /* 04-10-發電機室水霧滅火設備檢核.heic */,
+				0AA9EEC5877440D6722C297A /* 04-11-發電機室泡沫滅火設備檢核.heic */,
+				850B7063816D6E096DFFF90A /* 04-12-發電機室二氧化碳滅火設備檢核.heic */,
+				F27CDBAE171ED2EDF5B1E636 /* 04-13-鍋爐房水霧滅火設備檢核.heic */,
+				C1AB9FE10D45E7DB10B4D9AC /* 04-14-鍋爐房泡沫滅火設備檢核.heic */,
+				E3FC2A8AB68C323D942D0ACA /* 04-15-鍋爐房二氧化碳滅火設備檢核.heic */,
+				7E31C5F296DA26670EC72583 /* 04-16-廚房排油煙區水霧滅火設備檢核.heic */,
+				EF908567772C26DAB60DAB35 /* 04-17-廚房排油煙區泡沫滅火設備檢核.heic */,
+				5FCF65CBC5850019C4D3780F /* 04-18-廚房排油煙區二氧化碳滅火設備檢核.heic */,
+				FF762D7C1C7F353D08EF3854 /* 04-19-機械停車水霧滅火設備檢核.heic */,
+				5D90C7BDA8740059283138DD /* 04-20-機械停車泡沫滅火設備檢核.heic */,
+				B525E67259841E61B371FA80 /* 04-21-機械停車二氧化碳滅火設備檢核.heic */,
+				AA0FF00E4693E1409F832B39 /* 04-22-倉儲空間水霧滅火設備檢核.heic */,
+				01F56478B1FB9C83E1071A93 /* 04-23-倉儲空間泡沫滅火設備檢核.heic */,
+				691092147971D94398DCC6BF /* 04-24-倉儲空間二氧化碳滅火設備檢核.heic */,
+				E942CF9C6181C54056044018 /* 04-25-化學品儲放水霧滅火設備檢核.heic */,
+				58E62C3B2A31FCCDAEDB068B /* 04-26-化學品儲放泡沫滅火設備檢核.heic */,
+				43EC91CF906DDBF14FAB11E8 /* 04-27-化學品儲放二氧化碳滅火設備檢核.heic */,
+				144541B228A6F4573E224BA7 /* 04-28-變電設備水霧滅火設備檢核.heic */,
+				03AB4AFAE800BA2C9B2AFC20 /* 04-29-變電設備泡沫滅火設備檢核.heic */,
+				684E493E33913D12C405C6D8 /* 04-30-變電設備二氧化碳滅火設備檢核.heic */,
+				8D6EFFE392E533511D6B2BD4 /* 04-31-通信機房水霧滅火設備檢核.heic */,
+				A8FE1C1D3BBCF8231655EB10 /* 04-32-通信機房泡沫滅火設備檢核.heic */,
+				460D8F001AD2952EF1E6188C /* 04-33-通信機房二氧化碳滅火設備檢核.heic */,
+				72A6A9DD54D19AC7B0660237 /* 04-34-資料機房水霧滅火設備檢核.heic */,
+				E43988582096B7064D869894 /* 04-35-資料機房泡沫滅火設備檢核.heic */,
+				A55DBE5B2E88511A82FBC64A /* 05-01-火警自動警報設備.heic */,
+				71E60E5A46E857083447AAFE /* 05-02-手動報警設備.heic */,
+				D74F09CB069F5A5A89788E40 /* 05-03-緊急廣播設備.heic */,
+				5231B36967A69C61F94EC9A9 /* 05-04-走廊通道火警自動警報設備檢核.heic */,
+				0F397AA86A2F4E8B035FBE6E /* 05-05-走廊通道手動報警設備檢核.heic */,
+				CC8FF1913BC51E2D48587D57 /* 05-06-走廊通道緊急廣播設備檢核.heic */,
+				14D25E0ACE78924D3FA3F8F5 /* 05-07-樓梯間火警自動警報設備檢核.heic */,
+				C3450999E41879F2E5A8F716 /* 05-08-樓梯間手動報警設備檢核.heic */,
+				F16F91F7F006EB34B0F7E796 /* 05-09-樓梯間緊急廣播設備檢核.heic */,
+				55E3633E671F949B31841659 /* 05-10-管道間火警自動警報設備檢核.heic */,
+				4802A50E5381837B8F555F42 /* 05-11-管道間手動報警設備檢核.heic */,
+				1D16E524F49B2332903047E3 /* 05-12-管道間緊急廣播設備檢核.heic */,
+				C7FABA6C5488AF47AD2E426E /* 05-13-電梯昇降路火警自動警報設備檢核.heic */,
+				6EFCF763B9A4A2AA1BA2FB09 /* 05-14-電梯昇降路手動報警設備檢核.heic */,
+				3AA6812CC8A1C07D54C35DA9 /* 05-15-電梯昇降路緊急廣播設備檢核.heic */,
+				5DE09772C640484D18417633 /* 05-16-旅館客房火警自動警報設備檢核.heic */,
+				6593261155183D6969961780 /* 05-17-旅館客房手動報警設備檢核.heic */,
+				3A46D2F8BCF3BA1D9697540A /* 05-18-旅館客房緊急廣播設備檢核.heic */,
+				774CC3EF1FA8947D582CDD1B /* 05-19-醫療機構火警自動警報設備檢核.heic */,
+				029160B421335D2C2E6EC36C /* 05-20-醫療機構手動報警設備檢核.heic */,
+				8AC9C43C4EBCA3B5B85CCB71 /* 05-21-醫療機構緊急廣播設備檢核.heic */,
+				F1E337B56719898014058B86 /* 05-22-百貨商場火警自動警報設備檢核.heic */,
+				D84B29D26B6787EB89AD2C67 /* 05-23-百貨商場手動報警設備檢核.heic */,
+				E5CDB592540A499E5202B283 /* 05-24-百貨商場緊急廣播設備檢核.heic */,
+				C1F0E6F4688D7A1418E76DC5 /* 05-25-學校教室火警自動警報設備檢核.heic */,
+				62E6B84A0D6022437D08F01A /* 05-26-學校教室手動報警設備檢核.heic */,
+				EE1B2479CD98A5D84BDC5651 /* 05-27-學校教室緊急廣播設備檢核.heic */,
+				87E256DCE14720CDC81C5082 /* 05-28-停車空間火警自動警報設備檢核.heic */,
+				4E077F018BF7CDE2BBBA858F /* 05-29-停車空間手動報警設備檢核.heic */,
+				9CCA5369C5E0C75BB72EC759 /* 05-30-停車空間緊急廣播設備檢核.heic */,
+				6543ED0C6ECBAE1F714628BB /* 06-01-出口標示燈與避難方向指示燈.heic */,
+				67B11492CFC690F4F97C4965 /* 06-02-避難器具種類.heic */,
+				D7DFAE2AB5F43BBEBFC0FC66 /* 06-03-緊急照明設備.heic */,
+				97D0FC3AF98915138D222010 /* 06-04-走廊轉角出口標示燈檢核.heic */,
+				B81028485822061BCEA33A57 /* 06-05-走廊轉角避難方向指示燈檢核.heic */,
+				E687E3AF7D05B8F6CD630B0F /* 06-06-走廊轉角緊急照明設備檢核.heic */,
+				CA22FB2461D27D7AA3EFAAA7 /* 06-07-樓梯坡道出口標示燈檢核.heic */,
+				F1802A71D1A6D754A7903E12 /* 06-08-樓梯坡道避難方向指示燈檢核.heic */,
+				B66F91925557415A866ECFC5 /* 06-09-樓梯坡道緊急照明設備檢核.heic */,
+				421D8901424F0DD75D41A377 /* 06-10-地下層出口標示燈檢核.heic */,
+				553CDF1C591451E24F25B782 /* 06-11-地下層避難方向指示燈檢核.heic */,
+				B21AE82183AD231F279031DC /* 06-12-地下層緊急照明設備檢核.heic */,
+				74DD63947BD3F2A3E71AA1D4 /* 06-13-無開口樓層出口標示燈檢核.heic */,
+				4B432BF759B0A75C529DD303 /* 06-14-無開口樓層避難方向指示燈檢核.heic */,
+				FDBDFF10F1493F396FAA1794 /* 06-15-無開口樓層緊急照明設備檢核.heic */,
+				4D2C8FC92E7BDAA7D32B38BA /* 06-16-觀眾席出口標示燈檢核.heic */,
+				D8860499A5EAFC3625DDDEC0 /* 06-17-觀眾席避難方向指示燈檢核.heic */,
+				1B524E3E56A687F18D23E11A /* 06-18-觀眾席緊急照明設備檢核.heic */,
+				F3536638B11B8F9F1A009CD4 /* 06-19-旅館客房出口標示燈檢核.heic */,
+				69217833E3DB91C3B659B592 /* 06-20-旅館客房避難方向指示燈檢核.heic */,
+				2BB70B234706649B4395B6D8 /* 06-21-旅館客房緊急照明設備檢核.heic */,
+				3C3B44D5E42892D9B3C154A2 /* 06-22-醫療機構出口標示燈檢核.heic */,
+				962F1483C7AB705E8C569AE0 /* 06-23-醫療機構避難方向指示燈檢核.heic */,
+				8E5E0979489A1139F766934D /* 06-24-醫療機構緊急照明設備檢核.heic */,
+				C43CB39151233E0285DABFAA /* 06-25-學校教室出口標示燈檢核.heic */,
+				C51E3A5948508F71B93FB757 /* 06-26-學校教室避難方向指示燈檢核.heic */,
+				EB3A16992F9D20B0149F1C08 /* 06-27-學校教室緊急照明設備檢核.heic */,
+				BF494E88F31C776609F2FF6D /* 06-28-百貨商場出口標示燈檢核.heic */,
+				88D8AA7EE0DD0535E58847BF /* 06-29-百貨商場避難方向指示燈檢核.heic */,
+				2FD16060DCA41A1CC07D781B /* 06-30-百貨商場緊急照明設備檢核.heic */,
+				B3038ED8589B882B9BDBB30A /* 06-31-集合住宅出口標示燈檢核.heic */,
+				D7383A6BB7E028BCF308E1C0 /* 06-32-集合住宅避難方向指示燈檢核.heic */,
+				1043F0632374FC1F006BC4EE /* 06-33-集合住宅緊急照明設備檢核.heic */,
+				7B9C4FE6E115BE209BAD16E8 /* 06-34-工廠空間出口標示燈檢核.heic */,
+				702478E1DBD1DFC8FC823160 /* 06-35-工廠空間避難方向指示燈檢核.heic */,
+				609CE40933D9BCBF70F2ADC3 /* 07-01-排煙設備與防煙區劃.heic */,
+				7CBECFA182CFC079003564FF /* 07-02-連結送水管.heic */,
+				EEA7E99CA066BB25F79ECBDF /* 07-03-緊急電源插座.heic */,
+				286DBF576CAF92653D4D876F /* 07-04-地下建築連結送水管檢核.heic */,
+				16E3544656C9CF8E16885DC2 /* 07-05-地下建築排煙設備檢核.heic */,
+				1F6BD833B4BE87478C09205A /* 07-06-地下建築緊急電源插座檢核.heic */,
+				382D16953C578A3E43610E66 /* 07-07-地下層連結送水管檢核.heic */,
+				FA389C47A003072B7D59C379 /* 07-08-地下層排煙設備檢核.heic */,
+				73D419630E2FBEDD4F383B72 /* 07-09-地下層緊急電源插座檢核.heic */,
+				EEADCE0ECE6675F63A284A83 /* 07-10-特別安全梯連結送水管檢核.heic */,
+				AFF5B56B89B77B56515736F9 /* 07-11-特別安全梯排煙設備檢核.heic */,
+				DFA160BED7AF7D3220810996 /* 07-12-特別安全梯緊急電源插座檢核.heic */,
+				4A42FF8FE42A337FD2C140FE /* 07-13-緊急昇降機間連結送水管檢核.heic */,
+				B9C0353BB4C6A3B9EF8D457F /* 07-14-緊急昇降機間排煙設備檢核.heic */,
+				2836801EF1924F6E17FF502B /* 07-15-緊急昇降機間緊急電源插座檢核.heic */,
+				89F022ACF4A605C68B8559A3 /* 07-16-消防車動線連結送水管檢核.heic */,
+				A3DD4D2782213DA2B01AE840 /* 07-17-消防車動線排煙設備檢核.heic */,
+				146FBCE42DD09BCFEC322E01 /* 07-18-消防車動線緊急電源插座檢核.heic */,
+				5FBB857D8F1568D1A5558022 /* 07-19-屋頂平台連結送水管檢核.heic */,
+				18C8D03CCE42E8CD3BC95D1D /* 07-20-屋頂平台排煙設備檢核.heic */,
+				51EDB41187FED68026939C20 /* 07-21-屋頂平台緊急電源插座檢核.heic */,
+				022DFC94192FAF34D609A127 /* 07-22-機械排煙區連結送水管檢核.heic */,
+				47F50B7F136DF6656A94D0F0 /* 07-23-機械排煙區排煙設備檢核.heic */,
+				CA0D597D8CC273DD6ABCDC54 /* 07-24-機械排煙區緊急電源插座檢核.heic */,
+				8C87FB4C23FF74689C220B0C /* 07-25-防煙區劃連結送水管檢核.heic */,
+				CB288DBD9AAD24C59E357FD0 /* 08-01-設備標示錯誤.heic */,
+				C45AEE7B470976BED0BC7544 /* 08-02-檢修申報流程.heic */,
+				4B0E402014EB5AECF8EBA2CA /* 08-03-常見遮蔽缺失.heic */,
+				03E659FAC5D0DD0AB5B65437 /* 08-04-管理權人設備標示錯誤檢核.heic */,
+				3D2AB6F3D62AD81E29297836 /* 08-05-管理權人檢修申報流程檢核.heic */,
+				5CEDE4287E61C5B99230B70D /* 08-06-管理權人常見遮蔽缺失檢核.heic */,
+				67F218F9759F0CB1091F426E /* 08-07-設備標示設備標示錯誤檢核.heic */,
+				3E9DB4E281C203922B78FDEA /* 08-08-設備標示檢修申報流程檢核.heic */,
+				EA8D282ED57D1E7B069999C6 /* 08-09-設備標示常見遮蔽缺失檢核.heic */,
+				59DCAB4540248C221CDDDE3E /* 08-10-撒水頭遮蔽設備標示錯誤檢核.heic */,
+				7E7BDC7193821423BCBFD036 /* 08-11-撒水頭遮蔽檢修申報流程檢核.heic */,
+				5EE5F2D01BA41993F0E47E04 /* 08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic */,
+				7B8B83985C06DDBFB4902046 /* 08-13-消防栓箱遮蔽設備標示錯誤檢核.heic */,
+				B125AC6E72B1009B519BCF4B /* 08-14-消防栓箱遮蔽檢修申報流程檢核.heic */,
+				8FA66F276A9BDB63A6E4C031 /* 08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic */,
+				092A32AD74264417459EBABC /* 08-16-出口燈遮蔽設備標示錯誤檢核.heic */,
+				924EB04B4FA1F39368118500 /* 08-17-出口燈遮蔽檢修申報流程檢核.heic */,
+				AEC4BA12EC840356E0296BDE /* 08-18-出口燈遮蔽常見遮蔽缺失檢核.heic */,
+				121889CFF19C8EE406DB4B98 /* 08-19-滅火器過期設備標示錯誤檢核.heic */,
+				3A45BB9FA674DD864CA1CDE6 /* 08-20-滅火器過期檢修申報流程檢核.heic */,
+			);
+			path = images;
+			sourceTree = "<group>";
+		};
+		EB79EC9917AE896241616AA5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D2C547DE3340835F7348567C /* Assets.xcassets */,
+				E14AD869B794B44E28D99178 /* Configuration.storekit */,
+				60A44A994482D33719120026 /* PrivacyInfo.xcprivacy */,
+				D8A681B43B1901587D50B2BA /* data */,
+				EB771794FD12702CC502BDBE /* images */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F51CDA8A4398DCA87297C6A9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CD7645C0243612D291A9E62D /* Shared */,
+				B23513BAB95189721D5D4E79 /* Tab1_Illustrations */,
+				011EC46DAD6440C568194385 /* Tab2_FullText */,
+				F73AD8EAA0BA8E80511C55E7 /* Tab3_CommonClauses */,
+				F8F1AD98281848BD27FE61B5 /* Tab3_Gallery */,
+				8833EF192147DE892124DBAE /* Tab4_Calculators */,
+				A0E95C098685D432F6CA361E /* Tab5_Resources */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F63F58D9D53E062E7DB0159C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7C778C83E3A68029759707D1 /* TaiwanBuildingCode.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F73AD8EAA0BA8E80511C55E7 /* Tab3_CommonClauses */ = {
+			isa = PBXGroup;
+			children = (
+				72C9F9FB6431503C53721377 /* CommonClausesView.swift */,
+				6DE46ABFF3E1AAEAD0C195C9 /* FireCommonClausesView.swift */,
+			);
+			path = Tab3_CommonClauses;
+			sourceTree = "<group>";
+		};
+		F8F1AD98281848BD27FE61B5 /* Tab3_Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				902961F721F0814664555FBE /* GalleryView.swift */,
+			);
+			path = Tab3_Gallery;
+			sourceTree = "<group>";
+		};
+		FA8E820351B279CD71F20DAE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B39BE84CD9C82808246E9AE8 /* .fuse_hidden0000001300000007 */,
+				FABC0ECE19B31EC7585ECAED /* .fuse_hidden0000001500000008 */,
+				467B61B5122A0199FB896576 /* .fuse_hidden0000001700000009 */,
+				5813CF86276B44E1ABBB9766 /* AppTheme.swift */,
+				B06C41D2C41471C1361D2AA3 /* Constants.swift */,
+				496E9B827FF8105E345161F6 /* ContentView.swift */,
+				1D26EA0C66359E34E1C05341 /* TaiwanBuildingCodeApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2D18A6C4BF709B152A42B235 /* TaiwanBuildingCode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F4AF2CBAC60F779F464BABA /* Build configuration list for PBXNativeTarget "TaiwanBuildingCode" */;
+			buildPhases = (
+				68C2DB2DB91D4352E8E49650 /* Sources */,
+				50840C475AEDB3C9F325725A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TaiwanBuildingCode;
+			packageProductDependencies = (
+			);
+			productName = TaiwanBuildingCode;
+			productReference = 7C778C83E3A68029759707D1 /* TaiwanBuildingCode.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC612B27BCF0332C03020E89 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2D18A6C4BF709B152A42B235 = {
+						DevelopmentTeam = 7H7ZUG2WX8;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = E65DD03BC63FE86EFCBD4272 /* Build configuration list for PBXProject "FireCodeIllustrated" */;
+			developmentRegion = "zh-Hant";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hant",
+			);
+			mainGroup = 81C85964F5E675F5E1670488;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F63F58D9D53E062E7DB0159C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2D18A6C4BF709B152A42B235 /* TaiwanBuildingCode */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		50840C475AEDB3C9F325725A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DD7786F2C58D0C52D2EA0CF /* 01-01-室內消防栓設備.heic in Resources */,
+				6B84120DF17442BA4E22FFC3 /* 01-02-自動撒水設備.heic in Resources */,
+				6763F31684D9FDC5272EA5E1 /* 01-03-地下層與無開口樓層判定.heic in Resources */,
+				B56F3B664932EDEA8918EE66 /* 01-04-地下層室內消防栓設備檢核.heic in Resources */,
+				9811FCEE4ADD95C9F1D219AA /* 01-05-地下層自動撒水設備檢核.heic in Resources */,
+				A8BE67866D0373A2F8DC6231 /* 01-06-地下層樓層與面積設置判定檢核.heic in Resources */,
+				81D2A838FA8FDC4EA61E88C1 /* 01-07-無開口樓層室內消防栓設備檢核.heic in Resources */,
+				DD5582B6BD17E347CCF27335 /* 01-08-無開口樓層自動撒水設備檢核.heic in Resources */,
+				18365B1FFD34F9172D525ACD /* 01-09-無開口樓層樓層與面積設置判定檢核.heic in Resources */,
+				2B31C5326B99A5E1B96F6227 /* 01-10-高層建築室內消防栓設備檢核.heic in Resources */,
+				0925B191108BD470739EA6AB /* 01-11-高層建築自動撒水設備檢核.heic in Resources */,
+				CFB59EA6AA08FB423AE40DCE /* 01-12-高層建築樓層與面積設置判定檢核.heic in Resources */,
+				4278AF7909D327F35132F7A4 /* 01-13-複合用途室內消防栓設備檢核.heic in Resources */,
+				F9D05433A0794EEC6503E002 /* 01-14-複合用途自動撒水設備檢核.heic in Resources */,
+				DD7BA8628641FB8C8E358FD1 /* 01-15-複合用途樓層與面積設置判定檢核.heic in Resources */,
+				3C3A0C30AA4568C579CB6EDD /* 01-16-百貨商場室內消防栓設備檢核.heic in Resources */,
+				1ECF4D96DAEBB3B63885D543 /* 01-17-百貨商場自動撒水設備檢核.heic in Resources */,
+				9ED3D9889AE9BF211ACBDA81 /* 01-18-百貨商場樓層與面積設置判定檢核.heic in Resources */,
+				AA2B81CE1BFE0959A9E91811 /* 01-19-旅館客房室內消防栓設備檢核.heic in Resources */,
+				B533F86D0F61D18127C6186B /* 01-20-旅館客房自動撒水設備檢核.heic in Resources */,
+				10D83D8C2CA5063884A0C972 /* 01-21-旅館客房樓層與面積設置判定檢核.heic in Resources */,
+				C454D594FB510412455DF5C5 /* 01-22-醫療機構室內消防栓設備檢核.heic in Resources */,
+				D03F837C149E50DDEBD7B651 /* 01-23-醫療機構自動撒水設備檢核.heic in Resources */,
+				DA1E68FFBF5DDA7C85101ACE /* 01-24-醫療機構樓層與面積設置判定檢核.heic in Resources */,
+				7D4DCE8A088F432F7E47CD76 /* 01-25-學校教室室內消防栓設備檢核.heic in Resources */,
+				82A29A7FF331840C76C8E646 /* 01-26-學校教室自動撒水設備檢核.heic in Resources */,
+				7F8CB91354B99CD871E3D5EE /* 01-27-學校教室樓層與面積設置判定檢核.heic in Resources */,
+				97F704CBCC2D6704D9B03222 /* 01-28-室內停車場室內消防栓設備檢核.heic in Resources */,
+				69A2D9E269B875CAEC57E110 /* 01-29-室內停車場自動撒水設備檢核.heic in Resources */,
+				66516FC47D8D2879E2914ACD /* 01-30-室內停車場樓層與面積設置判定檢核.heic in Resources */,
+				E6A573803465B78B382A6BBC /* 02-01-滅火器設置場所.heic in Resources */,
+				0FD57490D87291CDEF52EE7C /* 02-02-第一種消防栓箱.heic in Resources */,
+				79F5F34DADAF9EE564D14555 /* 02-03-第二種消防栓箱.heic in Resources */,
+				A9F63EF67CBF695BE7AD2BE1 /* 02-04-地下層滅火器配置檢核.heic in Resources */,
+				D5035CA6B725862D81A30455 /* 02-05-地下層第一種消防栓箱檢核.heic in Resources */,
+				A85ABD32E4EB570A69E35A18 /* 02-06-地下層室外消防栓設備檢核.heic in Resources */,
+				29CD4EAE89C3D9C9FEF7F417 /* 02-07-電氣機房滅火器配置檢核.heic in Resources */,
+				90B02BFAC3BA739BADEECA49 /* 02-08-電氣機房第一種消防栓箱檢核.heic in Resources */,
+				00A1A4B1C2C3FB716F61D6D7 /* 02-09-電氣機房室外消防栓設備檢核.heic in Resources */,
+				506627971BFAE462A47E222D /* 02-10-廚房火源滅火器配置檢核.heic in Resources */,
+				A761E61322A95FB045351F19 /* 02-11-廚房火源第一種消防栓箱檢核.heic in Resources */,
+				262904272FE5994E3703A57F /* 02-12-廚房火源室外消防栓設備檢核.heic in Resources */,
+				2650EB18A5A5CB97DAB0D156 /* 02-13-放映室滅火器配置檢核.heic in Resources */,
+				B19CAB0FC54201F69D497CA2 /* 02-14-放映室第一種消防栓箱檢核.heic in Resources */,
+				F27D4D53DF71C029CC2533B6 /* 02-15-放映室室外消防栓設備檢核.heic in Resources */,
+				D663A0149DA90894598EF541 /* 02-16-商場賣場滅火器配置檢核.heic in Resources */,
+				33A5A3E9D31B938912053634 /* 02-17-商場賣場第一種消防栓箱檢核.heic in Resources */,
+				0CCD473CC51252E5E4C29F26 /* 02-18-商場賣場室外消防栓設備檢核.heic in Resources */,
+				FE74BC485CD0E225A304CD13 /* 02-19-工廠作業滅火器配置檢核.heic in Resources */,
+				AEFC82CB164375AB130FAE62 /* 02-20-工廠作業第一種消防栓箱檢核.heic in Resources */,
+				35A011310CCFB8A8C2DED72D /* 02-21-工廠作業室外消防栓設備檢核.heic in Resources */,
+				B7FB03CA20AEC5F7F3B393B4 /* 02-22-倉庫空間滅火器配置檢核.heic in Resources */,
+				4F8912A2ECA6422F4DEC84AA /* 02-23-倉庫空間第一種消防栓箱檢核.heic in Resources */,
+				2C94C9FE98EF3405DCA9111E /* 02-24-倉庫空間室外消防栓設備檢核.heic in Resources */,
+				52330B70405954AFF338AEE2 /* 02-25-停車空間滅火器配置檢核.heic in Resources */,
+				4BE2BCBCA2A36C6B09831F60 /* 02-26-停車空間第一種消防栓箱檢核.heic in Resources */,
+				0D8A1485B0A3C2145700CA0D /* 02-27-停車空間室外消防栓設備檢核.heic in Resources */,
+				6F94BDB7B5022B9FF3AE2149 /* 02-28-學校教室滅火器配置檢核.heic in Resources */,
+				F2E4AC85DB9CC3B110D56690 /* 02-29-學校教室第一種消防栓箱檢核.heic in Resources */,
+				785A18339CB830C90264C523 /* 02-30-學校教室室外消防栓設備檢核.heic in Resources */,
+				FD802A72AADAC0DEFD382EDD /* 02-31-辦公室滅火器配置檢核.heic in Resources */,
+				2CE417A8D4879C5841E6093A /* 02-32-辦公室第一種消防栓箱檢核.heic in Resources */,
+				0EF498F0B718D51D6E20389C /* 02-33-辦公室室外消防栓設備檢核.heic in Resources */,
+				6FF5BFA831D42645E462FE65 /* 02-34-旅館樓層滅火器配置檢核.heic in Resources */,
+				4414FE2AD90BB0B2C8F8039E /* 02-35-旅館樓層第一種消防栓箱檢核.heic in Resources */,
+				03267B6DE414309859B53FF7 /* 03-01-撒水頭淨空與障礙物.heic in Resources */,
+				C6E541CA50E69F0F1762B12F /* 03-02-撒水設備送水口.heic in Resources */,
+				DCFC0DA5C63D12F99D52A27E /* 03-03-撒水設備水源.heic in Resources */,
+				F94FC9564BBB9F8A5F3E03B1 /* 03-04-流水檢知裝置.heic in Resources */,
+				3CBA3472A0D72FD2E518CFC4 /* 03-05-倉庫貨架撒水設備送水口檢核.heic in Resources */,
+				AE9AD31130AA489F8CF32CFD /* 03-06-倉庫貨架撒水設備水源檢核.heic in Resources */,
+				4F3DDFC207E45223442E7D9C /* 03-07-停車空間撒水頭淨空檢核.heic in Resources */,
+				6F5C175E371E433B8CACABA3 /* 03-08-停車空間撒水設備送水口檢核.heic in Resources */,
+				75D817592DD05B9E3BBDE58B /* 03-09-停車空間撒水設備水源檢核.heic in Resources */,
+				9781D4C8C17695E328869B56 /* 03-10-走廊轉角撒水頭淨空檢核.heic in Resources */,
+				F2BAD1CB32C04CCA634A601D /* 03-11-走廊轉角撒水設備送水口檢核.heic in Resources */,
+				9735F4B230B94704C523C7A9 /* 03-12-走廊轉角撒水設備水源檢核.heic in Resources */,
+				F2E684AF3B4A6996D33CD8D3 /* 03-13-辦公室天花撒水頭淨空檢核.heic in Resources */,
+				24063BB4D1F0077A90C9FC31 /* 03-14-辦公室天花撒水設備送水口檢核.heic in Resources */,
+				F0A68533A02C88AA2BE3A9B7 /* 03-15-辦公室天花撒水設備水源檢核.heic in Resources */,
+				75B2301B7D94DF1E7C34004F /* 03-16-管線密集區撒水頭淨空檢核.heic in Resources */,
+				6A3F9442B6FC1D832270BE7C /* 03-17-管線密集區撒水設備送水口檢核.heic in Resources */,
+				773FA2A9B2CB280FDEF5A482 /* 03-18-管線密集區撒水設備水源檢核.heic in Resources */,
+				16AED8F371594C39DC7D2A53 /* 03-19-地下層撒水頭淨空檢核.heic in Resources */,
+				4782E4530F7F9753390132A3 /* 03-20-地下層撒水設備送水口檢核.heic in Resources */,
+				3F8685CA09C25E40F33FDB87 /* 03-21-地下層撒水設備水源檢核.heic in Resources */,
+				8B629CA11FF2CEE77DDF7173 /* 03-22-無開口樓層撒水頭淨空檢核.heic in Resources */,
+				A6772FF0FBC95B9F9FD7DC24 /* 03-23-無開口樓層撒水設備送水口檢核.heic in Resources */,
+				5AD49CB2B903E2ADE5199FEC /* 03-24-無開口樓層撒水設備水源檢核.heic in Resources */,
+				7358661041B3A0828E3561E1 /* 03-25-高架儲存撒水頭淨空檢核.heic in Resources */,
+				2E38008EB996FB4574AA860F /* 03-26-高架儲存撒水設備送水口檢核.heic in Resources */,
+				17F277352DFDFBD764642D9F /* 03-27-高架儲存撒水設備水源檢核.heic in Resources */,
+				E4223881C4001C1C946947E0 /* 03-28-挑空空間撒水頭淨空檢核.heic in Resources */,
+				28E0E20288988AE1C5E112C2 /* 03-29-挑空空間撒水設備送水口檢核.heic in Resources */,
+				A6D8BB85F5CCE4B1415CFDC9 /* 03-30-挑空空間撒水設備水源檢核.heic in Resources */,
+				75E8C881FA79409D868BB7CF /* 03-31-裝修天花撒水頭淨空檢核.heic in Resources */,
+				EADEA5D68E83B1C836D43400 /* 03-32-裝修天花撒水設備送水口檢核.heic in Resources */,
+				1AFC8163E569899D7883DB8F /* 03-33-裝修天花撒水設備水源檢核.heic in Resources */,
+				3EBA37BB2830ECA092298805 /* 03-34-機房空間撒水頭淨空檢核.heic in Resources */,
+				78500DFC5EEEC1E939396C40 /* 03-35-機房空間撒水設備送水口檢核.heic in Resources */,
+				156EE0440BC15DDEE72126EA /* 03-36-機房空間撒水設備水源檢核.heic in Resources */,
+				278FAA7B4827019748A163D3 /* 03-37-百貨商場撒水頭淨空檢核.heic in Resources */,
+				DB0F7CB7F2C00486A45FF12E /* 03-38-百貨商場撒水設備送水口檢核.heic in Resources */,
+				B9BE6CB8A2064F8B0FFEA2B8 /* 03-39-百貨商場撒水設備水源檢核.heic in Resources */,
+				4FFE632836C0E4CC235D6128 /* 03-40-餐飲區撒水頭淨空檢核.heic in Resources */,
+				4B8D6227952C240D12545734 /* 04-01-水霧滅火設備.heic in Resources */,
+				F99CD2824FB380D67A82582E /* 04-02-泡沫滅火設備.heic in Resources */,
+				180474A4006C69EE3738870D /* 04-03-二氧化碳滅火設備.heic in Resources */,
+				882FEC25E94CE568065CFB18 /* 04-04-油類危險區水霧滅火設備檢核.heic in Resources */,
+				E5C98AD7C50B457F402CA08F /* 04-05-油類危險區泡沫滅火設備檢核.heic in Resources */,
+				758D3C04B2C2887D7BF4F894 /* 04-06-油類危險區二氧化碳滅火設備檢核.heic in Resources */,
+				3A2E689BFE199808FE682928 /* 04-07-電氣機房水霧滅火設備檢核.heic in Resources */,
+				D0BCA2F6B906B2C6A0DB5970 /* 04-08-電氣機房泡沫滅火設備檢核.heic in Resources */,
+				6F4645DECF06EBC602B2F52C /* 04-09-電氣機房二氧化碳滅火設備檢核.heic in Resources */,
+				73D34F16EAE45A3728803ECE /* 04-10-發電機室水霧滅火設備檢核.heic in Resources */,
+				8AA167A4ACC38D3132B327E0 /* 04-11-發電機室泡沫滅火設備檢核.heic in Resources */,
+				B4C03D8C5DE587DB05456946 /* 04-12-發電機室二氧化碳滅火設備檢核.heic in Resources */,
+				25B9F5294210E7B574651957 /* 04-13-鍋爐房水霧滅火設備檢核.heic in Resources */,
+				F04CF8949C6656FB6999055B /* 04-14-鍋爐房泡沫滅火設備檢核.heic in Resources */,
+				7202E21FCA1F4399DD14D896 /* 04-15-鍋爐房二氧化碳滅火設備檢核.heic in Resources */,
+				A6B2A005B0DBFD4DEB4AD0BF /* 04-16-廚房排油煙區水霧滅火設備檢核.heic in Resources */,
+				7583B91D7732A4430AF1A8A7 /* 04-17-廚房排油煙區泡沫滅火設備檢核.heic in Resources */,
+				782F7B2B16B3C32605989576 /* 04-18-廚房排油煙區二氧化碳滅火設備檢核.heic in Resources */,
+				DD2B81DDDEA3ED06AA929E37 /* 04-19-機械停車水霧滅火設備檢核.heic in Resources */,
+				0B3037FFCDC83D94F12F41D8 /* 04-20-機械停車泡沫滅火設備檢核.heic in Resources */,
+				4B6878C1D34E10D7085B7353 /* 04-21-機械停車二氧化碳滅火設備檢核.heic in Resources */,
+				D0F3F6D53B456258AE053C3B /* 04-22-倉儲空間水霧滅火設備檢核.heic in Resources */,
+				1068D0E4AEAC87F98022BB27 /* 04-23-倉儲空間泡沫滅火設備檢核.heic in Resources */,
+				B4B8AA77ADEDAC87805805FD /* 04-24-倉儲空間二氧化碳滅火設備檢核.heic in Resources */,
+				FD175369DB187C2853DDFC70 /* 04-25-化學品儲放水霧滅火設備檢核.heic in Resources */,
+				F54F85E0717D1BA7252C1A5A /* 04-26-化學品儲放泡沫滅火設備檢核.heic in Resources */,
+				12057023628D1D491F6B96E7 /* 04-27-化學品儲放二氧化碳滅火設備檢核.heic in Resources */,
+				D07DD599B603D221FF7822FF /* 04-28-變電設備水霧滅火設備檢核.heic in Resources */,
+				FEA5A62458068BC033EEAE64 /* 04-29-變電設備泡沫滅火設備檢核.heic in Resources */,
+				94CCC9B8D849D6C5E896C6A9 /* 04-30-變電設備二氧化碳滅火設備檢核.heic in Resources */,
+				6ADF53EBC954C6B89AE091D8 /* 04-31-通信機房水霧滅火設備檢核.heic in Resources */,
+				2BDA8B358651FB21A47655E3 /* 04-32-通信機房泡沫滅火設備檢核.heic in Resources */,
+				1B1B60D7BC41BA61F3D13F30 /* 04-33-通信機房二氧化碳滅火設備檢核.heic in Resources */,
+				E2B94540033C3253327359D6 /* 04-34-資料機房水霧滅火設備檢核.heic in Resources */,
+				2BF9E8CEAE09E93FE10473EF /* 04-35-資料機房泡沫滅火設備檢核.heic in Resources */,
+				339C3D882D3DDC9C54F4801C /* 05-01-火警自動警報設備.heic in Resources */,
+				CEB5CABCEE2F63B84A302964 /* 05-02-手動報警設備.heic in Resources */,
+				BDCB6FED08B15E01234B31DB /* 05-03-緊急廣播設備.heic in Resources */,
+				773316841F486E90DE8A6AF3 /* 05-04-走廊通道火警自動警報設備檢核.heic in Resources */,
+				D2D9DD26186BC8CBD2C9C2AF /* 05-05-走廊通道手動報警設備檢核.heic in Resources */,
+				F67FBD38FA0E3EEBAAD7CE11 /* 05-06-走廊通道緊急廣播設備檢核.heic in Resources */,
+				A284A92352F38A1A2857A83C /* 05-07-樓梯間火警自動警報設備檢核.heic in Resources */,
+				E4092505FD1243E856E885BD /* 05-08-樓梯間手動報警設備檢核.heic in Resources */,
+				BC9E3F9F66E579B73F1BC4EF /* 05-09-樓梯間緊急廣播設備檢核.heic in Resources */,
+				AADD568BE6A0CB11B84D84E7 /* 05-10-管道間火警自動警報設備檢核.heic in Resources */,
+				B2A76EC3469A7CCB2C7E4508 /* 05-11-管道間手動報警設備檢核.heic in Resources */,
+				D6E041AE22B8EC408EED0837 /* 05-12-管道間緊急廣播設備檢核.heic in Resources */,
+				59C33393D3D84E14248600DA /* 05-13-電梯昇降路火警自動警報設備檢核.heic in Resources */,
+				C9BB93A322F29B4354AE483E /* 05-14-電梯昇降路手動報警設備檢核.heic in Resources */,
+				7E060835DDC80F27B89A195A /* 05-15-電梯昇降路緊急廣播設備檢核.heic in Resources */,
+				CF371DCB5F027F8EA8D94670 /* 05-16-旅館客房火警自動警報設備檢核.heic in Resources */,
+				EC6EA4DE7130FE57411B20F2 /* 05-17-旅館客房手動報警設備檢核.heic in Resources */,
+				1B90E5BFE4F8A42D9A370E0D /* 05-18-旅館客房緊急廣播設備檢核.heic in Resources */,
+				A9D45F2F073A53B36485DF6F /* 05-19-醫療機構火警自動警報設備檢核.heic in Resources */,
+				363DADCA1FB9FEB8783C12F5 /* 05-20-醫療機構手動報警設備檢核.heic in Resources */,
+				DD2E0C428AFC4B1B6432F71A /* 05-21-醫療機構緊急廣播設備檢核.heic in Resources */,
+				79D6CCEF69C49FF5411B3573 /* 05-22-百貨商場火警自動警報設備檢核.heic in Resources */,
+				1AA6F6B100A430E17360075D /* 05-23-百貨商場手動報警設備檢核.heic in Resources */,
+				20AD506C61995F8AFAA47A9A /* 05-24-百貨商場緊急廣播設備檢核.heic in Resources */,
+				4AA0A80346615AB49BE19F6D /* 05-25-學校教室火警自動警報設備檢核.heic in Resources */,
+				69AA6F2853387875AAC85862 /* 05-26-學校教室手動報警設備檢核.heic in Resources */,
+				30FCEB85418D4D6D6250F873 /* 05-27-學校教室緊急廣播設備檢核.heic in Resources */,
+				106D6E674953A437B1D38EF8 /* 05-28-停車空間火警自動警報設備檢核.heic in Resources */,
+				D771940893F5948690F3440A /* 05-29-停車空間手動報警設備檢核.heic in Resources */,
+				20F97EEEEF5117423214714E /* 05-30-停車空間緊急廣播設備檢核.heic in Resources */,
+				C88851BA6564559DB1D1313C /* 06-01-出口標示燈與避難方向指示燈.heic in Resources */,
+				7CECB381956CC32BECFE7E98 /* 06-02-避難器具種類.heic in Resources */,
+				593B3EB83FAABE2B3E048C2C /* 06-03-緊急照明設備.heic in Resources */,
+				EF9AE1318B42480A54D6BCB6 /* 06-04-走廊轉角出口標示燈檢核.heic in Resources */,
+				2E3DB3EECEAB2AA45094EEE9 /* 06-05-走廊轉角避難方向指示燈檢核.heic in Resources */,
+				2DB2401CEE9E93D29210AB83 /* 06-06-走廊轉角緊急照明設備檢核.heic in Resources */,
+				1D6F7F2040813B19949B2012 /* 06-07-樓梯坡道出口標示燈檢核.heic in Resources */,
+				B06A72087DA1192565DD57E8 /* 06-08-樓梯坡道避難方向指示燈檢核.heic in Resources */,
+				677706A63947F2FAA4730732 /* 06-09-樓梯坡道緊急照明設備檢核.heic in Resources */,
+				7B9C754D5331F182C3787F33 /* 06-10-地下層出口標示燈檢核.heic in Resources */,
+				6C5137EA38A8B77DFC9303DF /* 06-11-地下層避難方向指示燈檢核.heic in Resources */,
+				EFA80205F58FFAB0D7D904D9 /* 06-12-地下層緊急照明設備檢核.heic in Resources */,
+				D8C5FCFFCDD1FE716815BE6E /* 06-13-無開口樓層出口標示燈檢核.heic in Resources */,
+				D74C6757C7D102533DCED9A5 /* 06-14-無開口樓層避難方向指示燈檢核.heic in Resources */,
+				C6761E1A23E63C420A1ABBEC /* 06-15-無開口樓層緊急照明設備檢核.heic in Resources */,
+				4D10F3D72D671DE99579D6FE /* 06-16-觀眾席出口標示燈檢核.heic in Resources */,
+				791F683B8DC1ED0B6F0A2FC0 /* 06-17-觀眾席避難方向指示燈檢核.heic in Resources */,
+				59932196AB9157C93BA1E9B6 /* 06-18-觀眾席緊急照明設備檢核.heic in Resources */,
+				5230F3AF3C020A4EF1D3B0EF /* 06-19-旅館客房出口標示燈檢核.heic in Resources */,
+				BB17D65A3245BB767682725D /* 06-20-旅館客房避難方向指示燈檢核.heic in Resources */,
+				88F6A2D92FD80A165BF0DC73 /* 06-21-旅館客房緊急照明設備檢核.heic in Resources */,
+				AB53A843F8C5A035DD899545 /* 06-22-醫療機構出口標示燈檢核.heic in Resources */,
+				48F9D82F86CF8AA46BA321B6 /* 06-23-醫療機構避難方向指示燈檢核.heic in Resources */,
+				11DB5BA8F8ACF7042180160F /* 06-24-醫療機構緊急照明設備檢核.heic in Resources */,
+				7DD32284CB05AD127A107E89 /* 06-25-學校教室出口標示燈檢核.heic in Resources */,
+				2E3558BD339EF1FE816ABDF2 /* 06-26-學校教室避難方向指示燈檢核.heic in Resources */,
+				36183BB98866B802F414169D /* 06-27-學校教室緊急照明設備檢核.heic in Resources */,
+				D809D914940A8E48782203EC /* 06-28-百貨商場出口標示燈檢核.heic in Resources */,
+				046DAEA144FE367DA3E25130 /* 06-29-百貨商場避難方向指示燈檢核.heic in Resources */,
+				99582D3FB55DC170AC902784 /* 06-30-百貨商場緊急照明設備檢核.heic in Resources */,
+				F3369C54576F8FBAAED207A0 /* 06-31-集合住宅出口標示燈檢核.heic in Resources */,
+				6122BEB8189F305E4C137645 /* 06-32-集合住宅避難方向指示燈檢核.heic in Resources */,
+				874B777BCE7F5CEA8F340576 /* 06-33-集合住宅緊急照明設備檢核.heic in Resources */,
+				3639BBE6731A57AF488841BB /* 06-34-工廠空間出口標示燈檢核.heic in Resources */,
+				8841F3D0A75ACFAEA31BFD27 /* 06-35-工廠空間避難方向指示燈檢核.heic in Resources */,
+				18B0464FF12AC65E1D627BA8 /* 07-01-排煙設備與防煙區劃.heic in Resources */,
+				7CFA9EB8838FEF19A6F23B47 /* 07-02-連結送水管.heic in Resources */,
+				09F594D6A97E915CAF022DD0 /* 07-03-緊急電源插座.heic in Resources */,
+				6D153824D15787B6C54A0452 /* 07-04-地下建築連結送水管檢核.heic in Resources */,
+				F0C6B0CAE904B58598350520 /* 07-05-地下建築排煙設備檢核.heic in Resources */,
+				E235C5C03DA89BAA0744E210 /* 07-06-地下建築緊急電源插座檢核.heic in Resources */,
+				FEE378ECCA5A9AA6297724E4 /* 07-07-地下層連結送水管檢核.heic in Resources */,
+				DAC8C2EE661AAD992167BB69 /* 07-08-地下層排煙設備檢核.heic in Resources */,
+				E7C2687B25CD1B6814EAE4B7 /* 07-09-地下層緊急電源插座檢核.heic in Resources */,
+				09E0497FCF06C0F82D6E0609 /* 07-10-特別安全梯連結送水管檢核.heic in Resources */,
+				293C57272A05B4B62B092B8F /* 07-11-特別安全梯排煙設備檢核.heic in Resources */,
+				A532AC191E5552856DE5B379 /* 07-12-特別安全梯緊急電源插座檢核.heic in Resources */,
+				E6D20808FED28E392426ADEA /* 07-13-緊急昇降機間連結送水管檢核.heic in Resources */,
+				1840B81BA4DE16BBE81E9410 /* 07-14-緊急昇降機間排煙設備檢核.heic in Resources */,
+				772AFB12295423B3567E09BD /* 07-15-緊急昇降機間緊急電源插座檢核.heic in Resources */,
+				0F5E13E8D8740834B61BA32F /* 07-16-消防車動線連結送水管檢核.heic in Resources */,
+				C1FCDF529525C1EE8B01FA3C /* 07-17-消防車動線排煙設備檢核.heic in Resources */,
+				BB7B66EF1EC0108E30ABA55B /* 07-18-消防車動線緊急電源插座檢核.heic in Resources */,
+				C0E4BFD99C5DFE88435A7781 /* 07-19-屋頂平台連結送水管檢核.heic in Resources */,
+				2A5344F4E57847FC80E28F4C /* 07-20-屋頂平台排煙設備檢核.heic in Resources */,
+				E3625B5BB0D08308EE765E64 /* 07-21-屋頂平台緊急電源插座檢核.heic in Resources */,
+				6B2946A7FAD3DC33BA9D1BCC /* 07-22-機械排煙區連結送水管檢核.heic in Resources */,
+				5F94129584E3935264090204 /* 07-23-機械排煙區排煙設備檢核.heic in Resources */,
+				3A7D3FA279C5A6C428339967 /* 07-24-機械排煙區緊急電源插座檢核.heic in Resources */,
+				B59BE5A9D754A7E865254E3E /* 07-25-防煙區劃連結送水管檢核.heic in Resources */,
+				E597862DE1B8107C80A4E2D5 /* 08-01-設備標示錯誤.heic in Resources */,
+				0DA2CD0C875F7FAE2FBEBC97 /* 08-02-檢修申報流程.heic in Resources */,
+				CC1A5D70CB5FB68EAB90FC2A /* 08-03-常見遮蔽缺失.heic in Resources */,
+				69B4DD310D016952F41DF1D9 /* 08-04-管理權人設備標示錯誤檢核.heic in Resources */,
+				F92AF8A3774C97DA1F8B7649 /* 08-05-管理權人檢修申報流程檢核.heic in Resources */,
+				E7B41C76338EF2DE2FBEA92E /* 08-06-管理權人常見遮蔽缺失檢核.heic in Resources */,
+				5C87E12666C15FFFFF5AFEDF /* 08-07-設備標示設備標示錯誤檢核.heic in Resources */,
+				DBD76F1FB775D56FC0C5FD60 /* 08-08-設備標示檢修申報流程檢核.heic in Resources */,
+				A89722428CC3246D0D65885A /* 08-09-設備標示常見遮蔽缺失檢核.heic in Resources */,
+				150FC24CF67D0B0130FDCE88 /* 08-10-撒水頭遮蔽設備標示錯誤檢核.heic in Resources */,
+				F3FC9BD4F6B50B1E976FB787 /* 08-11-撒水頭遮蔽檢修申報流程檢核.heic in Resources */,
+				90452D5F903758F0A0ABC0C1 /* 08-12-撒水頭遮蔽常見遮蔽缺失檢核.heic in Resources */,
+				A60FCE9B292D3C7A8A6CD2B7 /* 08-13-消防栓箱遮蔽設備標示錯誤檢核.heic in Resources */,
+				15443B16854099FDF9B5CD23 /* 08-14-消防栓箱遮蔽檢修申報流程檢核.heic in Resources */,
+				75883F6BAD4CCF2179606980 /* 08-15-消防栓箱遮蔽常見遮蔽缺失檢核.heic in Resources */,
+				38739F209A3CF00ECB07DB3F /* 08-16-出口燈遮蔽設備標示錯誤檢核.heic in Resources */,
+				BA071ABD4663491B7C4394C3 /* 08-17-出口燈遮蔽檢修申報流程檢核.heic in Resources */,
+				8145039A44B2F3D255B28220 /* 08-18-出口燈遮蔽常見遮蔽缺失檢核.heic in Resources */,
+				6ABFB1BE2BCF84BE86C72DC1 /* 08-19-滅火器過期設備標示錯誤檢核.heic in Resources */,
+				2063C3DDF73EF93477F4C009 /* 08-20-滅火器過期檢修申報流程檢核.heic in Resources */,
+				D30E2BBC8B4743CF1CDFA0AD /* Assets.xcassets in Resources */,
+				B88F4C012333A6A14C557C70 /* Configuration.storekit in Resources */,
+				16FC47893EF6C07AA374CA84 /* PrivacyInfo.xcprivacy in Resources */,
+				198265531C52B847B4127B0D /* articles.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		68C2DB2DB91D4352E8E49650 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B79B336DDBC4E219ED71A93 /* AppTheme.swift in Sources */,
+				F3A7C692D361DDDF57B24901 /* ArticleData.swift in Sources */,
+				DB994D76A8F9A6B0A279BD1A /* ArticleDetailView.swift in Sources */,
+				1765C4650C9FAD5E47EB1E8F /* ArticleStore.swift in Sources */,
+				74C51B6C3505F5B8DB657F8D /* BCRCalculatorView.swift in Sources */,
+				FCE653FBD426365E9E78DF48 /* BookmarkStore.swift in Sources */,
+				5E25223D2265ED94741ECBF2 /* Calculator.swift in Sources */,
+				2935642251E72F96DB214129 /* CalculatorComponents.swift in Sources */,
+				59ACAE0F66D28D253743463D /* CalculatorContainer.swift in Sources */,
+				BCCE9DF0054F302AB7A1B764 /* CalculatorsHomeView.swift in Sources */,
+				45E990524C3F5F2E2DCC5560 /* CommonClausesView.swift in Sources */,
+				38FD5D5147437C598B62BBAE /* Constants.swift in Sources */,
+				72490D91FFD0BF52DD0FC2D2 /* ContentView.swift in Sources */,
+				7297F010F4B2751D13122AA6 /* DesignCalculators.swift in Sources */,
+				EAA7FF594601C4A726FB20CD /* EquipCalculators.swift in Sources */,
+				9E89DD0B3FED50EF7681EAE8 /* FARCalculatorView.swift in Sources */,
+				7D4714AC3E36BC72B73591C4 /* FireCalculators.swift in Sources */,
+				2EA3D57F558CBFA5250AF5F8 /* FireCommonClausesView.swift in Sources */,
+				AC4899E368A89958BE2F9EAF /* FireDecisionView.swift in Sources */,
+				A69B4CDDCB1290EF7E5202BB /* FloorAreaCalculatorView.swift in Sources */,
+				7F923C2D64F9DC0B646154D1 /* FullTextHomeView.swift in Sources */,
+				8471ADC34CB65EEFBBD45C2A /* GalleryView.swift in Sources */,
+				09284DAB2A23564BF9721A5B /* IAPManager.swift in Sources */,
+				3F118A015CF6A01AE92387E4 /* IllustrationsHomeView.swift in Sources */,
+				EE2B5F765F9FEE85BAF09E3B /* IsoHouseView.swift in Sources */,
+				963248F04D078E4A58DBBDA7 /* IsoIconsView.swift in Sources */,
+				02006957D4B5A1B4550FDF26 /* OnboardingView.swift in Sources */,
+				92565FAFEAEA292A398963F0 /* PaywallView.swift in Sources */,
+				5AE14EDCB67C4F8FBAD3C439 /* PreviewLockView.swift in Sources */,
+				8B5623FCC899867BB01FB7CB /* ProfessionalTool.swift in Sources */,
+				E396D2DB6E0847D209384F35 /* ProfessionalToolsView.swift in Sources */,
+				7EA6C5C1AD077BC50CD44CB0 /* RegulatoryResource.swift in Sources */,
+				08E9FA7AA07F728AD980B9DA /* RegulatoryResourcesView.swift in Sources */,
+				77BB3FB4A233C4B367F05FD4 /* ResourceJPEG.swift in Sources */,
+				4F7CD4D2012E15B7505B28DD /* SearchView.swift in Sources */,
+				CAFD8D87D1EF9FA055F53EA0 /* StructCalculators.swift in Sources */,
+				88A4AF85887759452008EDCC /* TaiwanBuildingCodeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1217036E9BCDD4B3056E20A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TaiwanBuildingCode/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taiwanarch.firecode;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3297D2F8C1F8331A34DFDF98 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7H7ZUG2WX8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		852A915F39A4723A5C7391CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 6;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7H7ZUG2WX8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B7E87CCEC1271A921612D6B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TaiwanBuildingCode/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taiwanarch.firecode;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3F4AF2CBAC60F779F464BABA /* Build configuration list for PBXNativeTarget "TaiwanBuildingCode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7E87CCEC1271A921612D6B9 /* Debug */,
+				1217036E9BCDD4B3056E20A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E65DD03BC63FE86EFCBD4272 /* Build configuration list for PBXProject "FireCodeIllustrated" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				852A915F39A4723A5C7391CA /* Debug */,
+				3297D2F8C1F8331A34DFDF98 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC612B27BCF0332C03020E89 /* Project object */;
+}

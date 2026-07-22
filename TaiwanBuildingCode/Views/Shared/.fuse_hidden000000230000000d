@@ -1,0 +1,73 @@
+//
+//  OnboardingView.swift
+//  建築技術規則 全圖解
+//
+//  3-page intro shown on first launch.
+//
+
+import SwiftUI
+
+struct OnboardingView: View {
+    let onFinish: () -> Void
+    @State private var page = 0
+
+    var body: some View {
+        VStack {
+            TabView(selection: $page) {
+                onboardPage(
+                    icon: "photo.on.rectangle.angled",
+                    title: "163 張高清圖解",
+                    body: "把生硬的法條變成一張就懂的圖。",
+                    color: AppTheme.designSeries
+                ).tag(0)
+
+                onboardPage(
+                    icon: "function",
+                    title: "30 個專業計算器",
+                    body: "容積率、建蔽率、樓梯、停車、防火、結構…一鍵算出來。",
+                    color: AppTheme.equipSeries
+                ).tag(1)
+
+                onboardPage(
+                    icon: "lock.shield.fill",
+                    title: "一次買斷 永久使用",
+                    body: "免費試用 8 張圖、5 個計算器；NT$399 一次買斷全功能，沒有訂閱、沒有廣告。",
+                    color: AppTheme.primary
+                ).tag(2)
+            }
+            .tabViewStyle(.page)
+            .indexViewStyle(.page(backgroundDisplayMode: .always))
+
+            Button(page < 2 ? "下一步" : "開始使用") {
+                if page < 2 {
+                    withAnimation { page += 1 }
+                } else {
+                    onFinish()
+                }
+            }
+            .frame(maxWidth: .infinity)
+            .padding(.vertical, 14)
+            .background(AppTheme.primary, in: RoundedRectangle(cornerRadius: 12))
+            .foregroundStyle(.white)
+            .padding()
+        }
+    }
+
+    private func onboardPage(icon: String, title: String, body: String, color: Color) -> some View {
+        VStack(spacing: 22) {
+            Spacer()
+            Image(systemName: icon).font(.system(size: 84)).foregroundStyle(color)
+            Text(title).font(.largeTitle.bold())
+            Text(body)
+                .font(.body)
+                .foregroundStyle(.secondary)
+                .multilineTextAlignment(.center)
+                .padding(.horizontal, 32)
+            Spacer()
+        }
+    }
+}
+
+#Preview {
+    OnboardingView(onFinish: {})
+}

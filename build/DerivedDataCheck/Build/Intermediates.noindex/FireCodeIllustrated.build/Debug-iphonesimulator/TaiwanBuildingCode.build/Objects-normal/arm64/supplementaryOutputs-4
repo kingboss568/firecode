@@ -1,0 +1,37 @@
+{
+  "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/TaiwanBuildingCode/App/AppTheme.swift" : {
+    "const-values" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/AppTheme.swiftconstvalues",
+    "dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/AppTheme.d",
+    "diagnostics" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/AppTheme.dia",
+    "object" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/AppTheme.o",
+    "swift-dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/AppTheme.swiftdeps"
+  },
+  "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/TaiwanBuildingCode/Models/ArticleData.swift" : {
+    "const-values" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleData.swiftconstvalues",
+    "dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleData.d",
+    "diagnostics" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleData.dia",
+    "object" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleData.o",
+    "swift-dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleData.swiftdeps"
+  },
+  "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/TaiwanBuildingCode/Services/ArticleStore.swift" : {
+    "const-values" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleStore.swiftconstvalues",
+    "dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleStore.d",
+    "diagnostics" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleStore.dia",
+    "object" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleStore.o",
+    "swift-dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleStore.swiftdeps"
+  },
+  "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/TaiwanBuildingCode/Views/Tab1_Illustrations/ArticleDetailView.swift" : {
+    "const-values" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleDetailView.swiftconstvalues",
+    "dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleDetailView.d",
+    "diagnostics" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleDetailView.dia",
+    "object" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleDetailView.o",
+    "swift-dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/ArticleDetailView.swiftdeps"
+  },
+  "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/TaiwanBuildingCode/Views/Tab4_Calculators/Calculators/BCRCalculatorView.swift" : {
+    "const-values" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/BCRCalculatorView.swiftconstvalues",
+    "dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/BCRCalculatorView.d",
+    "diagnostics" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/BCRCalculatorView.dia",
+    "object" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/BCRCalculatorView.o",
+    "swift-dependencies" : "/Volumes/Crucial X6/@CodexAPP 13套戰略/消防法規全圖解/xcode-project/build/DerivedDataCheck/Build/Intermediates.noindex/FireCodeIllustrated.build/Debug-iphonesimulator/TaiwanBuildingCode.build/Objects-normal/arm64/BCRCalculatorView.swiftdeps"
+  }
+}

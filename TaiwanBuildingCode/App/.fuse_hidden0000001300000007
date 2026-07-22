@@ -1,0 +1,39 @@
+//
+//  Constants.swift
+//  建築技術規則 全圖解
+//
+
+import Foundation
+
+enum Constants {
+    // MARK: - IAP
+    static let unlockProductID = "com.kingboss568.tbcode.fullunlock"
+
+    // MARK: - Free preview limits
+    static let freeIllustrationCount = 8
+    static let freeCalculatorCount   = 5
+    static let freeBookmarkLimit     = 3
+
+    // MARK: - Series mapping
+    /// chapter id → series id
+    /// design: Ch01–15, struct: Ch16–19, equip: Ch20–25
+    static func seriesId(forChapter chapter: String) -> String {
+        guard let n = Int(chapter) else { return "design" }
+        if n <= 15 { return "design" }
+        if n <= 19 { return "struct" }
+        return "equip"
+    }
+
+    static func seriesName(forSeriesId id: String) -> String {
+        switch id {
+        case "design": return "設計篇"
+        case "struct": return "構造篇"
+        case "equip":  return "設備篇"
+        default:       return id
+        }
+    }
+
+    // MARK: - Disclaimer
+    static let calculatorDisclaimer =
+        "⚠️ 本計算為估算用途，正式設計請依完整法規與專業判斷。"
+}

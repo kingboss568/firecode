@@ -1,0 +1,107 @@
+//
+//  IAPManager.swift
+//  建築技術規則 全圖解
+//
+//  StoreKit 2 wrapper for the single non-consumable unlock product.
+//
+
+import Foundation
+import StoreKit
+
+@MainActor
+final class IAPManager: ObservableObject {
+
+    @Published private(set) var isUnlocked: Bool = false
+    @Published private(set) var product: Product?
+    @Published private(set) var purchaseError: String?
+    @Published private(set) var isPurchasing: Bool = false
+
+    private var transactionTask: Task<Void, Never>?
+
+    // MARK: - Setup
+
+    func loadProduct() async {
+        do {
+            let products = try await Product.products(for: [Constants.unlockProductID])
+            self.product = products.first
+        } catch {
+            self.purchaseError = "讀取商品失敗：\(error.localizedDescription)"
+        }
+    }
+
+    /// Re-check current entitlements; flips isUnlocked.
+    func refreshEntitlements() async {
+        await loadProduct()
+        for await result in Transaction.currentEntitlements {
+            if case .verified(let t) = result, t.productID == Constants.unlockProductID {
+                self.isUnlocked = true
+                return
+            }
+        }
+        self.isUnlocked = false
+    }
+
+    /// Background listener for transactions (refunds, family sharing, etc.)
+    func startTransactionListener() async {
+        transactionTask?.cancel()
+        transactionTask = Task.detached { [weak self] in
+            for await result in Transaction.updates {
+                if case .verified(let t) = result {
+                    await t.finish()
+                    await self?.refreshEntitlements()
+                }
+            }
+        }
+    }
+
+    // MARK: - User actions
+
+    func purchase() async {
+        guard let product else { return }
+        isPurchasing = true
+        defer { isPurchasing = false }
+        do {
+            let result = try await product.purchase()
+            switch result {
+            case .success(let verification):
+                if case .verified(let t) = verification {
+                    await t.finish()
+                    await refreshEntitlements()
+                }
+            case .userCancelled:
+                break
+            case .pending:
+                purchaseError = "付款待確認，完成後將自動解鎖。"
+            @unknown default:
+                break
+            }
+        } catch {
+            purchaseError = "購買失敗：\(error.localizedDescription)"
+        }
+    }
+
+    func restore() async {
+        do {
+            try await AppStore.sync()
+            await refreshEntitlements()
+        } catch {
+            purchaseError = "恢復購買失敗：\(error.localizedDescription)"
+        }
+    }
+
+    // MARK: - Gating helper
+
+    /// Whether a calculator with this id is accessible.
+    func canAccess(calculatorID: String) -> Bool {
+        if isUnlocked { return true }
+        return CalculatorMeta.freePreviewIDs.contains(calculatorID)
+    }
+
+    /// Whether an article (illustration tab) is accessible.
+    /// Free tier sees first 8 articles (sorted by id).
+    func canAccess(article: Article, allArticles: [Article]) -> Bool {
+        if isUnlocked { return true }
+        let firstFreeIDs = Set(allArticles.prefix(Constants.freeIllustrationCount).map(\.id))
+        return firstFreeIDs.contains(article.id)
+    }
+}

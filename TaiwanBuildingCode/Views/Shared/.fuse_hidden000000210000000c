@@ -1,0 +1,92 @@
+//
+//  PaywallView.swift
+//  建築技術規則 全圖解
+//
+
+import SwiftUI
+
+struct PaywallView: View {
+    @EnvironmentObject var iap: IAPManager
+    @Environment(\.dismiss) var dismiss
+
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 24) {
+                Image(systemName: "lock.shield.fill")
+                    .font(.system(size: 64))
+                    .foregroundStyle(AppTheme.primary)
+
+                Text("解鎖完整版").font(.largeTitle.bold())
+                Text("一次買斷・永久使用・離線完整").foregroundStyle(.secondary)
+
+                VStack(alignment: .leading, spacing: 14) {
+                    feature("📷", "163 張高清圖解（2K 解析度）")
+                    feature("📜", "建築技術規則全文（離線可讀）")
+                    feature("⭐️", "業界常用條文懶人包")
+                    feature("🧮", "30 個專業計算器")
+                    feature("📤", "計算結果匯出 PDF 報告")
+                    feature("☁️", "iCloud 跨裝置同步書籤")
+                    feature("🚫", "永遠沒有廣告、沒有訂閱")
+                }
+                .padding()
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .background(AppTheme.cardBG, in: RoundedRectangle(cornerRadius: 16))
+
+                if let p = iap.product {
+                    Button {
+                        Task { await iap.purchase() }
+                    } label: {
+                        VStack(spacing: 4) {
+                            Text("立即解鎖")
+                                .font(.title2.bold())
+                            Text(p.displayPrice + "・一次買斷")
+                                .font(.subheadline)
+                                .foregroundStyle(.white.opacity(0.9))
+                        }
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                        .background(AppTheme.primary, in: RoundedRectangle(cornerRadius: 14))
+                        .foregroundStyle(.white)
+                    }
+                    .disabled(iap.isPurchasing)
+                } else {
+                    ProgressView("載入商品中...")
+                        .padding()
+                }
+
+                Button("已購買？恢復購買") {
+                    Task { await iap.restore() }
+                }
+                .font(.subheadline)
+
+                Text("購買後支援所有 iPhone / iPad，可在 Apple ID 任意裝置使用。")
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+            }
+            .padding()
+        }
+        .task {
+            await iap.refreshEntitlements()
+        }
+        .onChange(of: iap.isUnlocked) { _, newValue in
+            if newValue { dismiss() }
+        }
+        .alert("提示", isPresented: .constant(iap.purchaseError != nil)) {
+            Button("好") { }
+        } message: {
+            Text(iap.purchaseError ?? "")
+        }
+    }
+
+    private func feature(_ icon: String, _ text: String) -> some View {
+        HStack(alignment: .top, spacing: 10) {
+            Text(icon).font(.title3)
+            Text(text).font(.body)
+        }
+    }
+}
+
+#Preview {
+    PaywallView().environmentObject(IAPManager())
+}

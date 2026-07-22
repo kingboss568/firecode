@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>A597D036-4396-4108-8D1A-94A9ACE155DD</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>A597D036-4396-4108-8D1A-94A9ACE155DD.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>FireCodeIllustrated project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>TaiwanBuildingCode</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Archiving project FireCodeIllustrated with scheme TaiwanBuildingCode</string>
+			<key>timeStartedRecording</key>
+			<real>802874567.07954895</real>
+			<key>timeStoppedRecording</key>
+			<real>802874651.24597204</real>
+			<key>title</key>
+			<string>Archiving project FireCodeIllustrated with scheme TaiwanBuildingCode</string>
+			<key>uniqueIdentifier</key>
+			<string>A597D036-4396-4108-8D1A-94A9ACE155DD</string>
+		</dict>
+		<key>AE133817-B9A5-463C-A356-7EDAA968C41F</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>AE133817-B9A5-463C-A356-7EDAA968C41F.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>FireCodeIllustrated project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>TaiwanBuildingCode</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Archiving project FireCodeIllustrated with scheme TaiwanBuildingCode</string>
+			<key>timeStartedRecording</key>
+			<real>803299319.12577605</real>
+			<key>timeStoppedRecording</key>
+			<real>803299340.05954099</real>
+			<key>title</key>
+			<string>Archiving project FireCodeIllustrated with scheme TaiwanBuildingCode</string>
+			<key>uniqueIdentifier</key>
+			<string>AE133817-B9A5-463C-A356-7EDAA968C41F</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

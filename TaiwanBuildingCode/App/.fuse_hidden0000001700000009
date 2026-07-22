@@ -1,0 +1,53 @@
+//
+//  ContentView.swift
+//  建築技術規則 全圖解
+//
+//  Root TabView - 4 tabs.
+//
+
+import SwiftUI
+
+struct ContentView: View {
+    @EnvironmentObject var iapManager: IAPManager
+    @AppStorage("hasShownOnboarding") private var hasShownOnboarding = false
+
+    var body: some View {
+        TabView {
+            IllustrationsHomeView()
+                .tabItem {
+                    Label("圖解", systemImage: "photo.on.rectangle.angled")
+                }
+
+            FullTextHomeView()
+                .tabItem {
+                    Label("條文", systemImage: "doc.text.magnifyingglass")
+                }
+
+            CommonClausesView()
+                .tabItem {
+                    Label("常用", systemImage: "star.circle")
+                }
+
+            CalculatorsHomeView()
+                .tabItem {
+                    Label("計算器", systemImage: "function")
+                }
+        }
+        .tint(AppTheme.primary)
+        .sheet(isPresented: .init(
+            get: { !hasShownOnboarding },
+            set: { hasShownOnboarding = !$0 }
+        )) {
+            OnboardingView {
+                hasShownOnboarding = true
+            }
+        }
+    }
+}
+
+#Preview {
+    ContentView()
+        .environmentObject(ArticleStore.preview)
+        .environmentObject(BookmarkStore())
+        .environmentObject(IAPManager())
+}

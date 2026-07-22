@@ -1,0 +1,21 @@
+app_identifier ENV.fetch("APP_IDENTIFIER", "com.taiwanarch.firecode")
+app_version ENV.fetch("APP_VERSION", "1.2")
+metadata_path "./fastlane/metadata"
+screenshots_path "./fastlane/screenshots"
+platform "ios"
+languages(["zh-Hant"])
+submit_for_review false
+automatic_release true
+skip_binary_upload true
+app_review_information(
+  first_name: "Yu Shiung",
+  last_name: "Jiang",
+  phone_number: "+886952413678",
+  email_address: "jushiung@gmail.com",
+  notes: "本 App 不需要測試帳號。1.2 更新：修正首頁分類卡點擊後未進入分類內容的問題，首頁改為更高資訊密度版，包含 Banner、搜尋、統計列、五大分類、焦點卡、Pro 解鎖卡與精選圖解。免費版可直接瀏覽前 20 張圖解；請於解鎖頁測試 Apple 內購買流程；商品 ID：com.taiwanarch.firecode.fullunlock。法規內容為輔助速查，正式設計、申報與檢修仍以主管機關最新公告為準。"
+)
+submission_information({
+  add_id_info_uses_idfa: false,
+  export_compliance_uses_encryption: false,
+  content_rights_contains_third_party_content: false
+})

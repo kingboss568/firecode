@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>ApplicationProperties</key>
+	<dict>
+		<key>ApplicationPath</key>
+		<string>Applications/TaiwanBuildingCode.app</string>
+		<key>Architectures</key>
+		<array>
+			<string>arm64</string>
+		</array>
+		<key>CFBundleIdentifier</key>
+		<string>com.taiwanarch.firecode</string>
+		<key>CFBundleShortVersionString</key>
+		<string>1.2</string>
+		<key>CFBundleVersion</key>
+		<string>5</string>
+		<key>SigningIdentity</key>
+		<string>Apple Development: Yu Shiung Jiang (YUDBHD87U5)</string>
+		<key>Team</key>
+		<string>7H7ZUG2WX8</string>
+	</dict>
+	<key>ArchiveVersion</key>
+	<integer>2</integer>
+	<key>CreationDate</key>
+	<date>2026-06-16T10:42:20Z</date>
+	<key>Name</key>
+	<string>TaiwanBuildingCode</string>
+	<key>SchemeName</key>
+	<string>TaiwanBuildingCode</string>
+</dict>
+</plist>
